@@ -1,0 +1,25 @@
+{
+  "name": "winter-heating-bill",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Winter Heating Bill 2026-27: what EIA expects you to pay to heat your home this winter, and what Congress is deciding about heating aid.",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/*.node.mjs",
+    "build": "node scripts/check-data.mjs && vite build",
+    "preview": "vite preview",
+    "check-data": "node scripts/check-data.mjs"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tailwindcss": "^4.1.0",
+    "vite": "^7.0.0"
+  }
+}

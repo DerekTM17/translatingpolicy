@@ -1,0 +1,70 @@
+{
+  "asOf": "2026-10-06",
+  "winter": "2026-27",
+  "months": ["Nov", "Dec", "Jan", "Feb", "Mar"],
+  "fuels": [
+    { "id": "gas", "label": "Natural gas", "households": 60962, "unit": "$/Mcf" },
+    { "id": "electric", "label": "Electricity", "households": 57880, "unit": "cents/kWh" },
+    { "id": "propane", "label": "Propane", "households": 6361, "unit": "$/gal" },
+    { "id": "oil", "label": "Heating oil", "households": 4134, "unit": "$/gal" }
+  ],
+  "householdsNote": "Households by primary heating fuel, 2026, thousands, as shown in EIA's Winter Fuels Outlook tables (based on the American Community Survey).",
+  "regions": ["Northeast", "Midwest", "South", "West"],
+  "expenditure": {
+    "gas": { "Northeast": [879, -14], "Midwest": [613, -10], "South": [511, -15], "West": [590, 7], "US": [640, -9] },
+    "electric": { "Northeast": [1637, -3], "Midwest": [1380, 3], "South": [1079, 3], "West": [1151, 9], "US": [1196, 4] },
+    "propane": { "Northeast": [1687, -15], "Midwest": [1305, -4], "South": [1164, 0], "US": [1246, -3] },
+    "oil": { "US": [2115, 21] }
+  },
+  "price": {
+    "gas": { "Northeast": [16.12, -5], "Midwest": [10.38, -8], "South": [14.13, -16], "West": [15.10, -8], "US": [13.44, -9] },
+    "electric": { "Northeast": [26.19, 4], "Midwest": [16.87, 4], "South": [15.75, 4], "West": [20.47, 1], "US": [18.23, 3] },
+    "propane": { "Northeast": [3.28, -6], "Midwest": [2.04, -3], "South": [3.19, -1], "US": [2.52, -2] },
+    "oil": { "US": [5.26, 34] }
+  },
+  "usMonthly": {
+    "gas": [111, 140, 146, 128, 116],
+    "electric": [213, 253, 270, 230, 230],
+    "propane": [201, 274, 302, 251, 218],
+    "oil": [360, 465, 509, 420, 361]
+  },
+  "expenditureSource": "eia-wfo",
+  "eiaCause": "EIA says heating oil households pay more because distillate markets remain tight; milder Northeast weather offsets part of a larger price increase.",
+  "eiaCauseSource": "eia-press",
+  "stateRegion": {
+    "Northeast": ["CT", "ME", "MA", "NH", "NJ", "NY", "PA", "RI", "VT"],
+    "Midwest": ["IL", "IN", "IA", "KS", "MI", "MN", "MO", "NE", "ND", "OH", "SD", "WI"],
+    "South": ["AL", "AR", "DE", "DC", "FL", "GA", "KY", "LA", "MD", "MS", "NC", "OK", "SC", "TN", "TX", "VA", "WV"],
+    "West": ["AK", "AZ", "CA", "CO", "HI", "ID", "MT", "NV", "NM", "OR", "UT", "WA", "WY"]
+  },
+  "stateRegionSource": "census-regions",
+  "liheap": {
+    "asOf": "2026-11-19",
+    "deadline": "2026-12-11",
+    "deadlineSource": "pubpower-senate",
+    "releasedBillions": 3.6,
+    "releasedShare": 0.9,
+    "releasedDate": "2026-10-13",
+    "releasedSource": "pubpower-release",
+    "releasedNote": "Released under the Continuing Appropriations and Extensions Act, 2027 (Pub. L. 119-103). The remaining 10 percent is still pending.",
+    "positions": [
+      { "who": "President's FY2027 budget", "billions": 0, "extraBillions": 0, "status": "Requested April 2026", "source": "pappas" },
+      { "who": "FY2026 level (implied)", "billions": 4.045, "extraBillions": 0, "status": "House bill figure minus its stated $10 million increase", "source": "pubpower-house" },
+      { "who": "House FY2027 bill", "billions": 4.055, "extraBillions": 0, "status": "Passed committee; not passed by the full House as of Nov 19", "source": "pubpower-house" },
+      { "who": "Senate FY2027 draft", "billions": 4.07, "extraBillions": 1.0, "status": "Draft released Nov 19; no markup scheduled", "source": "pubpower-senate" }
+    ],
+    "householdsServedMillions": 6,
+    "householdsServedQualifier": "nearly",
+    "householdsServedSource": "pappas",
+    "householdsServedNote": "Figure as stated in a House member's press release; replace with HHS LIHEAP Performance Data before publication."
+  },
+  "sources": [
+    { "id": "eia-wfo", "name": "EIA Short-Term Energy Outlook, Winter Fuels Outlook 2026-27", "url": "https://www.eia.gov/outlooks/steo/report/perspectives/2026/10-winterfuels/article.php", "kind": "primary", "cites": "Nov to Mar household expenditures, prices, monthly U.S. averages, households by fuel" },
+    { "id": "eia-press", "name": "EIA press release, Oct 6, 2026: mixed picture for winter fuel costs", "url": "https://www.eia.gov/pressroom/releases/press593.php", "kind": "primary", "cites": "Cause of higher heating oil costs; about 3% of households use heating oil" },
+    { "id": "census-regions", "name": "U.S. Census Bureau, Census Regions and Divisions", "url": "https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf", "kind": "primary", "cites": "Which states are in each region" },
+    { "id": "pubpower-release", "name": "American Public Power Association, Oct 13, 2026: HHS releases $3.6 billion in FY 2027 LIHEAP funding", "url": "https://www.publicpower.org/periodical/article/hhs-releases-36-billion-fy-2027-liheap-funding", "kind": "secondary", "cites": "$3.6B released, 90% of annualized amount, Pub. L. 119-103" },
+    { "id": "pubpower-house", "name": "American Public Power Association, Jun 5, 2026: LIHEAP would get $4.055 billion under House bill", "url": "https://www.publicpower.org/periodical/article/liheap-funding-would-increase-10-million-4055-billion-under-appropriations-bill", "kind": "secondary", "cites": "House FY2027 Labor-HHS level and its $10 million increase" },
+    { "id": "pubpower-senate", "name": "American Public Power Association, Nov 19, 2026: Senate committee unveils $1 billion LIHEAP supplemental", "url": "https://www.publicpower.org/periodical/article/senate-committee-unveils-1-billion-liheap-supplemental-proposal", "kind": "secondary", "cites": "Senate draft $4.07B base plus $1B emergency; stopgap more likely in December" },
+    { "id": "pappas", "name": "Rep. Chris Pappas press release, Apr 8, 2026: opposition to eliminating LIHEAP", "url": "https://pappas.house.gov/media/press-releases/pappas-leads-opposition-to-trump-s-elimination-of-home-energy-assistance-program", "kind": "secondary", "cites": "FY2027 budget proposes eliminating LIHEAP; nearly six million households" }
+  ]
+}
