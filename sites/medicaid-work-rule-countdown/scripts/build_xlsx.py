@@ -119,7 +119,7 @@ sheet(
     wb,
     "Sources",
     ["ID", "Title", "Publisher", "Date", "Type", "Used for", "URL", "Read on"],
-    [[s["id"], s["title"], s["publisher"], s["date"], s["type"], s["usedFor"], s["url"], CHECKED] for s in sources],
+    [[s["id"], s["title"], s["publisher"], s["date"], s["type"], s["usedFor"], s["url"], s.get("checked", CHECKED)] for s in sources],
     [16, 60, 26, 12, 26, 60, 70, 12],
 )
 
@@ -132,7 +132,8 @@ sheet(
         [2, "Age", "Under 19 or 65 and older: likely does not apply.", "cms-factsheet, crs-r48755"],
         [3, "Medicare", "Entitled to or enrolled in Medicare: likely does not apply.", "cms-factsheet"],
         [4, "Medicaid group", "Covered only in the adult (expansion) group or certain 1115 demonstrations. Other groups: likely does not apply.", "cms-factsheet"],
-        [5, "Exemptions", "Any of: pregnant or postpartum; parent or caretaker of a child 13 or under or of a disabled person; medically frail (5 groups; extra impairment test vacated Oct 29, 2026); veteran with total disability rating; American Indian or Alaska Native; former foster youth; in drug or alcohol treatment; meets TANF work rules or in a SNAP household not exempt from SNAP work rules; inmate. Result: likely exempt.", "cms-factsheet, ml-vacatur, hma-ruling"],
+        [5, "Exemptions", "Any of: pregnant or postpartum; parent or caretaker of a child 13 or under or of a disabled person; medically frail (3 boxes covering the 5 groups; extra impairment test vacated Oct 29, 2026); veteran with total disability rating; American Indian or Alaska Native; former foster youth; in drug or alcohol treatment; meets TANF work rules or in a SNAP household not exempt from SNAP work rules; inmate. Result: likely exempt.", "cms-factsheet, ml-vacatur, hma-ruling"],
+        ["5a", "Disability", "A disability counts only if it fits a medically frail group: blind or disabled under SSA section 1614 (cannot do substantial work because of an impairment expected to last 12+ months), or a physical, intellectual or developmental disability that significantly impairs at least one activity of daily living. A third box covers substance use disorder, a disabling mental disorder, or a serious or complex medical condition. Disability-only results read 'Likely exempt, if your state agrees your condition fits.' A person who checks 'I have a disability or health condition, but I'm not sure it fits' gets 'Maybe exempt' and is told to ask the state agency for a medical frailty screening (or, if they also meet an activity, 'meets' plus that pointer). Changed Nov 29, 2026; before, any disability returned 'Likely exempt'.", "crs-r48755, cms-frailty-deck, ssa-1614, ml-vacatur, hma-ruling"],
         [6, "Activities", "80 hours a month of work, community service, or work program; half-time school; a combination; or income of at least federal minimum wage x 80 ($580 a month in 2026). Result: covered and likely meets it.", "cms-factsheet, fed-reg"],
         [7, "Fallback", "Any 'not sure' answer with no exemption or activity: unclear. Otherwise: likely covered. The result distinguishes reported grace-period protection, no grace period, and unconfirmed timing. Shows notice and hardship guidance.", "cms-factsheet, smd-26-006"],
     ],
@@ -148,6 +149,7 @@ sheet(
         ["Which states must run the rule", "CMS says 43 states and DC cover the affected groups. KFF (Nov 13, 2026) says 44 jurisdictions including DC: the 41 expansion jurisdictions (40 states plus DC) plus waiver groups in Georgia, Tennessee and Wisconsin. The 7 remaining states are not covered. These two counts agree."],
         ["Hold harmless positions", "No federal list exists. Positions come from dated public statements by governors or state agencies, as reported by news and trade outlets. States with no public statement are marked 'No public decision yet', not guessed. Leaning or undecided statements are labeled as such."],
         ["Early starts", "From a June 2026 law firm summary and the April 2026 KFF state survey. Nebraska's launch is confirmed by trade press; Montana, Iowa and Arkansas show planned dates."],
+        ["Disability criteria (Nov 29, 2026)", "Statute wording taken from CRS R48755 and the CMS medical frailty deck, which quote section 1902(xx)(9)(A)(ii); the US Code page itself could not be read whole from the build environment. Plain-language versions keep each legal test: 'keeps me from working and is expected to last at least a year' for SSA section 1614, and 'very hard to do at least one basic daily task' for 'significantly impairs one or more activities of daily living'. The checker does not decide frailty; it sends unsure users to their state."],
         ["Court cases", "From law firm and consulting summaries of the Oct 29, 2026 ruling and news coverage of the Nov 5, 2026 suit. The court order itself was not read for v1."],
         ["Not included in v1", "State enrollment counts for the adult group (data.medicaid.gov and catalog.data.gov could not be reached from the build environment). No coverage loss projections are shown on the page. No user answers are stored."],
         ["Refresh", "Recheck state positions weekly through Dec 11, 2026, then monthly. Edit src/data/*.json, then rerun scripts/build_xlsx.py."],

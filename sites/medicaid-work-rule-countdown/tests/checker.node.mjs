@@ -26,6 +26,34 @@ test('exemption wins over activities', () => {
   assert.equal(r.code, 'exempt');
   assert.ok(r.steps.some((s) => s.includes('Oct 29, 2026')));
 });
+test('each disability group is likely exempt, pending state review', () => {
+  for (const key of ['blind_disabled', 'adl', 'frail']) {
+    const r = evaluate({ ...base, exemptions: [key] }, states);
+    assert.equal(r.code, 'exempt', key);
+    assert.match(r.title, /if your state agrees/);
+    assert.ok(r.steps.some((s) => s.includes('medical frailty exemption')));
+  }
+});
+test('non-disability exemption keeps the plain exempt title', () => {
+  const r = evaluate({ ...base, exemptions: ['pregnant'] }, states);
+  assert.equal(r.code, 'exempt');
+  assert.match(r.title, /probably do not have to report hours/);
+  assert.ok(!r.steps.some((s) => s.includes('Oct 29, 2026')));
+});
+test('disability that may not fit is not called likely exempt', () => {
+  const r = evaluate({ ...base, exemptions: ['disability_unsure'] }, states);
+  assert.equal(r.code, 'maybe_exempt');
+  assert.ok(!/likely exempt/i.test(r.title));
+  assert.ok(r.steps.some((s) => s.includes('state Medicaid agency')));
+});
+test('unsure disability plus activities still meets, with a frailty pointer', () => {
+  const r = evaluate({ ...base, exemptions: ['disability_unsure'], activities: ['hours'] }, states);
+  assert.equal(r.code, 'meets');
+  assert.ok(r.steps.some((s) => s.includes('medical frailty exemption')));
+});
+test('a confirmed group outranks an unsure disability', () => {
+  assert.equal(evaluate({ ...base, exemptions: ['adl', 'disability_unsure'] }, states).code, 'exempt');
+});
 test('meets via income', () => {
   assert.equal(evaluate({ ...base, activities: ['income'] }, states).code, 'meets');
 });

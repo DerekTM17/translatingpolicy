@@ -19,7 +19,7 @@ export default function Sources() {
 
       <h2 className="h2 mt-12">Sources and method</h2>
       <p className="mt-2 max-w-3xl muted">
-        Rules come from federal primary sources first: the CMS rule and fact sheet, the Federal Register, and CMS guidance letters. State choices come from public statements by governors and state agencies as reported by news and trade outlets, each dated. When a state has said nothing public, we say so. Nothing on this page is estimated or invented. All facts checked Nov 22, 2026.
+        Rules come from federal primary sources first: the CMS rule and fact sheet, the Federal Register, and CMS guidance letters. State choices come from public statements by governors and state agencies as reported by news and trade outlets, each dated. When a state has said nothing public, we say so. Nothing on this page is estimated or invented. All facts checked Nov 22, 2026. Disability rules rechecked Nov 29, 2026.
       </p>
       <p className="mt-3">
         {import.meta.env.VITE_NO_DOWNLOADS ? (

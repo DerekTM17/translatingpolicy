@@ -8,6 +8,7 @@ const EMPTY = { state: '', age: '', medicare: '', group: '', exemptions: [], act
 const TONE = {
   not_applicable: 'tone-ok',
   exempt: 'tone-ok',
+  maybe_exempt: 'tone-unclear',
   meets: 'tone-meets',
   unclear: 'tone-unclear',
   at_risk: 'tone-risk',
@@ -115,7 +116,7 @@ export default function Checker() {
             <>
               <fieldset>
                 <legend className="font-semibold">5. Do any of these describe you?</legend>
-                <p className="text-sm muted">Check all that apply. Any one of these likely excuses you.</p>
+                <p className="text-sm muted">Check all that apply. If one of these fits you, you are likely excused.</p>
                 <div className="mt-2">
                   <Checks items={EXEMPTIONS} values={a.exemptions} onChange={set('exemptions')} unsureLabel="Not sure if any of these fit me" />
                 </div>
