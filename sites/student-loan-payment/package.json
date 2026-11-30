@@ -1,0 +1,25 @@
+{
+  "name": "student-loan-payment",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "SAVE is over: estimate your new federal student loan payment under RAP, IBR and the standard plans.",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/*.node.mjs",
+    "build": "node scripts/check-data.mjs && vite build",
+    "preview": "vite preview",
+    "check-data": "node scripts/check-data.mjs"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tailwindcss": "^4.1.0",
+    "vite": "^7.0.0"
+  }
+}
