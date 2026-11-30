@@ -5,10 +5,12 @@
 export const INCOME_THRESHOLD_2026 = 580; // federal minimum wage x 80 hours, per CMS
 export const HOURS_PER_MONTH = 80;
 
+export const DISABILITY_DURATION = 'has lasted or is expected to last at least 12 months in a row, or is expected to result in death';
+
 export const EXEMPTIONS = [
   { key: 'pregnant', label: 'I am pregnant, or I recently gave birth and have postpartum coverage' },
   { key: 'caregiver', label: 'I am a parent or caretaker of a child 13 or younger, or I care for a person with a disability' },
-  { key: 'blind_disabled', label: 'I am blind, or I have a disability that keeps me from working and is expected to last at least a year (Social Security’s disability test)' },
+  { key: 'blind_disabled', label: `I am blind, or I have a medically documented disability that prevents substantial paid work and ${DISABILITY_DURATION} (Social Security’s disability test)` },
   { key: 'adl', label: 'I have a physical, intellectual, or developmental disability that makes it very hard to do at least one basic daily task, like bathing, dressing, eating, using the toilet, or getting in and out of a bed or chair' },
   { key: 'frail', label: 'I have a substance use disorder, a mental health condition that is disabling, or a serious or complex medical condition' },
   { key: 'disability_unsure', label: 'I have a disability or health condition, but I’m not sure it fits the three above' },
@@ -182,7 +184,7 @@ export function evaluate(a, states) {
       title: 'Maybe exempt. It depends on your condition.',
       summary: 'The law excuses some people with disabilities or health conditions, but not every condition counts. Your state Medicaid agency decides.',
       steps: [
-        'You likely count if you are blind, have a disability that keeps you from working for at least a year, or have a disability that makes it very hard to do a basic daily task like bathing, dressing, or eating. A disabling mental health condition, a substance use disorder, or a serious or complex medical condition can also count.',
+        `You may qualify if you are blind or have a medically documented disability that prevents substantial paid work and ${DISABILITY_DURATION}. A disability that makes basic daily tasks like bathing, dressing, or eating very hard, a disabling mental health condition, a substance use disorder, or a serious or complex medical condition can also count.`,
         'Call your state Medicaid agency and ask to be screened for a medical frailty exemption. Have a doctor’s note or a disability benefit letter ready if you have one.',
         'Until your state says you are excused, keep records of any work, volunteer, or school hours.',
         'If you get a notice that you are out of compliance, you have 30 days to respond.',
