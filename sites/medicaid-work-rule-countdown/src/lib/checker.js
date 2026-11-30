@@ -5,10 +5,15 @@
 export const INCOME_THRESHOLD_2026 = 580; // federal minimum wage x 80 hours, per CMS
 export const HOURS_PER_MONTH = 80;
 
+export const DISABILITY_DURATION = 'has lasted or is expected to last at least 12 months in a row, or is expected to result in death';
+
 export const EXEMPTIONS = [
   { key: 'pregnant', label: 'I am pregnant, or I recently gave birth and have postpartum coverage' },
   { key: 'caregiver', label: 'I am a parent or caretaker of a child 13 or younger, or I care for a person with a disability' },
-  { key: 'frail', label: 'I have a disability, blindness, a substance use disorder, a disabling mental health condition, or a serious or complex medical condition' },
+  { key: 'blind_disabled', label: `I am blind, or I have a medically documented disability that prevents substantial paid work and ${DISABILITY_DURATION} (Social Security’s disability test)` },
+  { key: 'adl', label: 'I have a physical, intellectual, or developmental disability that makes it very hard to do at least one basic daily task, like bathing, dressing, eating, using the toilet, or getting in and out of a bed or chair' },
+  { key: 'frail', label: 'I have a substance use disorder, a mental health condition that is disabling, or a serious or complex medical condition' },
+  { key: 'disability_unsure', label: 'I have a disability or health condition, but I’m not sure it fits the three above' },
   { key: 'veteran', label: 'I am a veteran with a total disability rating' },
   { key: 'aian', label: 'I am American Indian or Alaska Native' },
   { key: 'foster', label: 'I was in foster care and now get Medicaid as a former foster youth' },
@@ -16,6 +21,13 @@ export const EXEMPTIONS = [
   { key: 'snaptanf', label: 'I already meet the TANF work rules, or I am in a SNAP household and not excused from SNAP work rules' },
   { key: 'jail', label: 'I am in jail or prison, or was recently released' },
 ];
+
+// The law's "medically frail" groups (Social Security Act sec. 1902(xx)(9)(A)(ii)):
+// blind or disabled under SSA sec. 1614, a disability that significantly impairs one or
+// more activities of daily living, a substance use disorder, a disabling mental disorder,
+// or a serious or complex medical condition. Not every disability fits, so a person who
+// is unsure gets pointed to their state agency instead of a "likely exempt" answer.
+export const FRAIL_KEYS = ['blind_disabled', 'adl', 'frail'];
 
 export const ACTIVITIES = [
   { key: 'hours', label: 'I work, volunteer, or join a job program at least ' + HOURS_PER_MONTH + ' hours a month (a mix counts)' },
@@ -116,20 +128,28 @@ export function evaluate(a, states) {
     };
   }
 
-  const ex = (a.exemptions || []).filter((k) => k !== 'unsure');
+  const ex = (a.exemptions || []).filter((k) => k !== 'unsure' && k !== 'disability_unsure');
+  const disabilityUnsure = (a.exemptions || []).includes('disability_unsure');
   if (ex.length > 0) {
+    const hasFrail = ex.some((k) => FRAIL_KEYS.includes(k));
+    const frailOnly = ex.every((k) => FRAIL_KEYS.includes(k));
     const steps = [
-      'Your state may already know this from its records. If it asks, send proof such as a doctor note, a benefit letter, or a school or tribal record.',
+      'Your state may already know this from its records. If it asks, send proof such as a doctor’s note, a benefit letter, or a school or tribal record.',
     ];
-    if (ex.includes('frail')) {
+    if (hasFrail) {
       steps.push(
-        'Since an Oct 29, 2026 court ruling, being in one of the medically frail groups should be enough. You should not also have to prove the condition limits your ability to work. CMS says it will appeal.',
+        'Your state decides whether your condition fits one of these groups, and it must check again at least once a year. If you are not sure, call your state Medicaid agency and ask to be screened for a medical frailty exemption.',
+        'An Oct 29, 2026 court ruling says being in one of these groups should be enough. You should not also have to prove the condition limits your ability to work. Sources differ on whether the ruling covers every state or only the states that sued, and CMS says it will appeal.',
       );
     }
     return {
       code: 'exempt',
-      title: 'Likely exempt. You probably do not have to report hours.',
-      summary: 'You checked at least one group the law excuses from the rule.',
+      title: frailOnly
+        ? 'Likely exempt, if your state agrees your condition fits.'
+        : 'Likely exempt. You probably do not have to report hours.',
+      summary: frailOnly
+        ? 'The law excuses people in certain disability and health groups, called "medically frail." You checked at least one of them.'
+        : 'You checked at least one group the law excuses from the rule.',
       steps,
       caveats: maybeUnsure(a, caveats),
     };
@@ -150,6 +170,23 @@ export function evaluate(a, states) {
       steps: [
         'Keep pay stubs, volunteer logs, or school enrollment records.',
         'New applicants must show at least one month before applying (states can ask for up to three). At renewal, states pick how many months to check.',
+        'If you get a notice that you are out of compliance, you have 30 days to respond.',
+        ...(disabilityUnsure
+          ? ['Your disability or health condition may also excuse you. Ask your state Medicaid agency to screen you for a medical frailty exemption.']
+          : []),
+      ],
+      caveats: maybeUnsure(a, caveats),
+    };
+  }
+  if (disabilityUnsure) {
+    return {
+      code: 'maybe_exempt',
+      title: 'Maybe exempt. It depends on your condition.',
+      summary: 'The law excuses some people with disabilities or health conditions, but not every condition counts. Your state Medicaid agency decides.',
+      steps: [
+        `You may qualify if you are blind or have a medically documented disability that prevents substantial paid work and ${DISABILITY_DURATION}. A disability that makes basic daily tasks like bathing, dressing, or eating very hard, a disabling mental health condition, a substance use disorder, or a serious or complex medical condition can also count.`,
+        'Call your state Medicaid agency and ask to be screened for a medical frailty exemption. Have a doctor’s note or a disability benefit letter ready if you have one.',
+        'Until your state says you are excused, keep records of any work, volunteer, or school hours.',
         'If you get a notice that you are out of compliance, you have 30 days to respond.',
       ],
       caveats: maybeUnsure(a, caveats),
