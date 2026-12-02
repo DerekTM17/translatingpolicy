@@ -1,0 +1,52 @@
+{
+  "asOf": "2026-11-30",
+  "statuses": {
+    "single": "Single",
+    "mfj": "Married filing jointly",
+    "hoh": "Head of household",
+    "mfs": "Married filing separately"
+  },
+  "rates": [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37],
+  "years": {
+    "2026": {
+      "source": "rp2532",
+      "standardDeduction": { "single": 16100, "mfj": 32200, "hoh": 24150, "mfs": 16100 },
+      "agedBlindExtra": { "married": 1650, "unmarried": 2050 },
+      "childTaxCredit": 2200,
+      "childTaxCreditRefundable": 1700,
+      "upperBounds": {
+        "single": [12400, 50400, 105700, 201775, 256225, 640600],
+        "mfj": [24800, 100800, 211400, 403550, 512450, 768700],
+        "hoh": [17700, 67450, 105700, 201750, 256200, 640600],
+        "mfs": [12400, 50400, 105700, 201775, 256225, 384350]
+      }
+    },
+    "2027": {
+      "source": "rp2635",
+      "standardDeduction": { "single": 16600, "mfj": 33200, "hoh": 24925, "mfs": 16600 },
+      "agedBlindExtra": { "married": 1700, "unmarried": 2100 },
+      "childTaxCredit": 2300,
+      "childTaxCreditRefundable": 1800,
+      "upperBounds": {
+        "single": [12800, 52025, 109125, 208325, 264550, 661375],
+        "mfj": [25600, 104050, 218250, 416650, 529100, 793650],
+        "hoh": [18250, 69650, 109100, 208300, 264550, 661350],
+        "mfs": [12800, 52025, 109125, 208325, 264550, 396825]
+      }
+    }
+  },
+  "ctcPhaseout": {
+    "threshold": { "single": 200000, "mfj": 400000, "hoh": 200000, "mfs": 200000 },
+    "per1000": 50,
+    "note": "Statutory threshold under 26 U.S.C. 24(b), not indexed for inflation. Applied here to adjusted gross income as a stand-in for modified AGI."
+  },
+  "checks": {
+    "note": "Bracket base amounts published in Rev. Proc. 2026-35 section .01, used by the tests to confirm the formula.",
+    "2027": {
+      "mfj": [2560, 11974, 37098, 84714, 120698, 213290.5],
+      "hoh": [1825, 7993, 16672, 40480, 58480, 197360],
+      "single": [1280, 5987, 18549, 42357, 60349, 199237.75],
+      "mfs": [1280, 5987, 18549, 42357, 60349, 106645.25]
+    }
+  }
+}
