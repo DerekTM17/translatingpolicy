@@ -1,0 +1,471 @@
+{
+ "asOf": "2026-12-01",
+ "federal": {
+  "rate": 7.25,
+  "since": "2009-07-24",
+  "cpiJul2009": 215.351,
+  "cpiLatest": 337.511,
+  "cpiLatestMonth": "2026-10"
+ },
+ "states": [
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "state2026": null,
+   "state2027": null,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "No state minimum wage; federal $7.25 applies."
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "state2026": 14.0,
+   "state2027": 14.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "No Jan 1, 2027 change listed by DOL. Check the July 2027 step from the 2024 ballot measure (open question)."
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "state2026": 15.15,
+   "state2027": 15.65,
+   "jan2027": "secondary",
+   "source2027": "adp-2027",
+   "note": ""
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "state2026": 11.0,
+   "state2027": 11.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "Employers with 4+ employees."
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "state2026": 16.9,
+   "state2027": 17.4,
+   "jan2027": "verified",
+   "source2027": "ca-dir",
+   "note": ""
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "state2026": 15.16,
+   "state2027": 15.71,
+   "jan2027": "secondary",
+   "source2027": "adp-2027",
+   "note": "Denver and some cities set higher local rates."
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "state2026": 16.94,
+   "state2027": 17.48,
+   "jan2027": "verified",
+   "source2027": "ct-gov",
+   "note": ""
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "state2026": 15.0,
+   "state2027": 15.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia",
+   "state2026": 18.4,
+   "state2027": 18.4,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "Adjusts each July 1, not January."
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "state2026": 15.0,
+   "state2027": 15.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "Reached $15 in Sept 2026; inflation updates start Jan 1, 2028."
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "state2026": 5.15,
+   "state2027": 5.15,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "State rate $5.15; federal $7.25 applies to covered employers."
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "state2026": 16.0,
+   "state2027": 16.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "state2026": 15.0,
+   "state2027": 15.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "Employers with 4+ employees."
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "state2026": null,
+   "state2027": null,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "No state minimum wage; federal $7.25 applies."
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "state2026": 15.1,
+   "state2027": 15.7,
+   "jan2027": "secondary",
+   "source2027": "adp-2027",
+   "note": ""
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "state2026": 15.0,
+   "state2027": 15.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "state2026": 15.0,
+   "state2027": 15.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "state2026": 13.73,
+   "state2027": 15.0,
+   "jan2027": "verified",
+   "source2027": "dol-state",
+   "note": "Scheduled by law (DOL page)."
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "state2026": 11.41,
+   "state2027": 11.87,
+   "jan2027": "secondary",
+   "source2027": "adp-2027",
+   "note": ""
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "state2026": null,
+   "state2027": null,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "No state minimum wage; federal $7.25 applies."
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "state2026": 15.0,
+   "state2027": 15.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "state2026": 10.85,
+   "state2027": 11.2,
+   "jan2027": "secondary",
+   "source2027": "adp-2027",
+   "note": "Businesses with sales over $110,000."
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "state2026": 15.0,
+   "state2027": 15.26,
+   "jan2027": "secondary",
+   "source2027": "adp-2027",
+   "note": "Employers with 4+ employees."
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "state2026": 12.0,
+   "state2027": 12.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "state2026": 15.92,
+   "state2027": 16.48,
+   "jan2027": "secondary",
+   "source2027": "adp-2027",
+   "note": "Employers with 6+ employees; small and seasonal employers $16.25 in 2027."
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "state2026": 12.0,
+   "state2027": 12.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "state2026": 16.0,
+   "state2027": 16.0,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "Rest of state. NYC, Long Island and Westchester stay at $17.00; no 2027 increase."
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "state2026": 11.0,
+   "state2027": 11.4,
+   "jan2027": "secondary",
+   "source2027": "adp-2027",
+   "note": "Employers with gross receipts of $405,000+."
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "state2026": 15.55,
+   "state2027": 15.55,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "Standard rate; adjusts each July 1. Portland metro $16.80."
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "state2026": 16.0,
+   "state2027": 17.0,
+   "jan2027": "secondary",
+   "source2027": "adp-2027",
+   "note": ""
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "state2026": null,
+   "state2027": null,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "No state minimum wage; federal $7.25 applies."
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "state2026": 11.85,
+   "state2027": 12.3,
+   "jan2027": "secondary",
+   "source2027": "adp-2027",
+   "note": ""
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "state2026": null,
+   "state2027": null,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "No state minimum wage; federal $7.25 applies."
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "state2026": 14.42,
+   "state2027": 14.91,
+   "jan2027": "secondary",
+   "source2027": "adp-2027",
+   "note": ""
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "state2026": 12.77,
+   "state2027": 13.75,
+   "jan2027": "verified",
+   "source2027": "va-doli",
+   "note": ""
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "state2026": 17.13,
+   "state2027": 17.73,
+   "jan2027": "verified",
+   "source2027": "wa-lni",
+   "note": ""
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "state2026": 8.75,
+   "state2027": 8.75,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "Employers with 6+ employees at one location."
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "state2026": 7.25,
+   "state2027": 7.25,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": ""
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "state2026": 5.15,
+   "state2027": 5.15,
+   "jan2027": "none",
+   "source2027": "dol-state",
+   "note": "State rate $5.15; federal $7.25 applies to covered employers."
+  }
+ ]
+}

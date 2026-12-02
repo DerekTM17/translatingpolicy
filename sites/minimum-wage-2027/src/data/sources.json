@@ -1,0 +1,65 @@
+[
+ {
+  "id": "dol-state",
+  "label": "U.S. Department of Labor, Wage and Hour Division: State Minimum Wage Laws (updated Nov 5, 2026)",
+  "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+  "used": "2026 state rates for all states and DC; Michigan's scheduled Jan 1, 2027 increase to $15.00; which states have no Jan 1 change listed",
+  "cadence": "Updated as states change rates"
+ },
+ {
+  "id": "dol-federal",
+  "label": "U.S. Department of Labor: Federal minimum wage under the Fair Labor Standards Act",
+  "url": "https://www.dol.gov/general/topic/wages/minimumwage",
+  "used": "Federal minimum $7.25, in effect since July 24, 2009",
+  "cadence": "Changes only by act of Congress"
+ },
+ {
+  "id": "ca-dir",
+  "label": "California Department of Industrial Relations, News Release 2026-66 (Aug 13, 2026)",
+  "url": "https://dir.ca.gov/DIRNews/2026/2026-66.html",
+  "used": "California 2027 rate $17.40",
+  "cadence": "Announced each August"
+ },
+ {
+  "id": "wa-lni",
+  "label": "Washington Department of Labor and Industries, news release (Sept 30, 2026)",
+  "url": "https://www.lni.wa.gov/news-events/article/26-17",
+  "used": "Washington 2027 rate $17.73 (up 3.5% from $17.13)",
+  "cadence": "Announced each fall"
+ },
+ {
+  "id": "ct-gov",
+  "label": "Office of Governor Ned Lamont, press release (Aug 5, 2026)",
+  "url": "https://portal.ct.gov/governor/news/press-releases/2026/08-2026/governor-lamont-announces-minimum-wage-will-increase",
+  "used": "Connecticut 2027 rate $17.48 (ECI-indexed, up 3.2%)",
+  "cadence": "Announced each summer"
+ },
+ {
+  "id": "va-doli",
+  "label": "Virginia Department of Labor and Industry, minimum wage page (modified Sept 2, 2026)",
+  "url": "https://doli.virginia.gov/?p=23822346",
+  "used": "Virginia 2027 rate $13.75",
+  "cadence": "Announced each fall"
+ },
+ {
+  "id": "adp-2027",
+  "label": "ADP SBS HR Tip of the Week, 60+ minimum wage increases set for Jan 1, 2027 (Nov 9, 2026). SECONDARY: verify each against the state labor department before publishing",
+  "url": "https://sbshrs.adpinfo.com/blog/60-minimum-wage-increases-set-for-january-1-2027-is-your-state-county-or-city-one-of-them",
+  "used": "2027 rates for AZ, CO, ME, MN, MT, NE, NJ, OH, RI, SD, VT; New York no change",
+  "cadence": "One-time compilation"
+ },
+ {
+  "id": "bls-cpi",
+  "label": "BLS CPI-U, U.S. city average, all items (series CUUR0000SA0); October 2026 release, Nov 10, 2026",
+  "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+  "used": "Inflation adjustment of $7.25 from July 2009 (215.351) to October 2026 (337.511)",
+  "cadence": "Monthly"
+ },
+ {
+  "id": "hawley-welch",
+  "label": "Sen. Josh Hawley, press release: Higher Wages for American Workers Act (June 10, 2025)",
+  "url": "https://www.hawley.senate.gov/hawley-welch-introduce-legislation-to-increase-federal-minimum-wage-to-15-per-hour",
+  "used": "Pending bipartisan bill to raise the federal minimum to $15 and index it",
+  "cadence": "Check congress.gov for status"
+ }
+]
