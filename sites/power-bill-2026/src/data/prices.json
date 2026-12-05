@@ -1,0 +1,425 @@
+{
+ "asOf": "2026-12-04",
+ "month": "September 2026",
+ "yearAgoMonth": "September 2025",
+ "us": {
+  "sep2026": 18.17,
+  "yoyPct": 0.7
+ },
+ "steo": {
+  "release": "2026-10-06",
+  "res2025": 17.3,
+  "res2026": 18.2,
+  "res2027": 18.7
+ },
+ "states": [
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "sep2026": 16.6,
+   "sep2025": null,
+   "yoyPct": 1.5,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "sep2026": 28.0,
+   "sep2025": null,
+   "yoyPct": 2.9,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "sep2026": 14.9,
+   "sep2025": 15.3,
+   "yoyPct": -2.2,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "sep2026": 14.5,
+   "sep2025": null,
+   "yoyPct": 5.2,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "sep2026": 30.9,
+   "sep2025": 31.9,
+   "yoyPct": -3.2,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "sep2026": 17.9,
+   "sep2025": null,
+   "yoyPct": 8.4,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "sep2026": 27.1,
+   "sep2025": 30.4,
+   "yoyPct": -10.9,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "sep2026": 18.9,
+   "sep2025": null,
+   "yoyPct": 4.1,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia",
+   "sep2026": 25.8,
+   "sep2025": 23.6,
+   "yoyPct": 9.2,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "sep2026": 14.7,
+   "sep2025": 15.8,
+   "yoyPct": -6.5,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "sep2026": 16.3,
+   "sep2025": null,
+   "yoyPct": 6.5,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "sep2026": 48.3,
+   "sep2025": 39.5,
+   "yoyPct": 22.2,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "sep2026": 14.4,
+   "sep2025": 12.5,
+   "yoyPct": 15.1,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "sep2026": 19.1,
+   "sep2025": null,
+   "yoyPct": 0.7,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "sep2026": 17.1,
+   "sep2025": null,
+   "yoyPct": 0.4,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "sep2026": 15.0,
+   "sep2025": null,
+   "yoyPct": 2.2,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "sep2026": 15.8,
+   "sep2025": null,
+   "yoyPct": 5.1,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "sep2026": 13.5,
+   "sep2025": null,
+   "yoyPct": 1.0,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "sep2026": 13.3,
+   "sep2025": null,
+   "yoyPct": 8.1,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "sep2026": 31.3,
+   "sep2025": 27.9,
+   "yoyPct": 12.2,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "sep2026": 21.5,
+   "sep2025": null,
+   "yoyPct": 2.1,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "sep2026": 31.0,
+   "sep2025": null,
+   "yoyPct": 2.2,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "sep2026": 23.2,
+   "sep2025": 21.2,
+   "yoyPct": 9.2,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "sep2026": 17.4,
+   "sep2025": null,
+   "yoyPct": 1.8,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "sep2026": 14.5,
+   "sep2025": null,
+   "yoyPct": 3.7,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "sep2026": 16.0,
+   "sep2025": null,
+   "yoyPct": 2.5,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "sep2026": 15.7,
+   "sep2025": null,
+   "yoyPct": 7.2,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "sep2026": 13.9,
+   "sep2025": null,
+   "yoyPct": 3.0,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "sep2026": 13.3,
+   "sep2025": null,
+   "yoyPct": -0.2,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "sep2026": 29.2,
+   "sep2025": null,
+   "yoyPct": 5.2,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "sep2026": 24.6,
+   "sep2025": null,
+   "yoyPct": 5.7,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "sep2026": 17.0,
+   "sep2025": null,
+   "yoyPct": 4.3,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "sep2026": 28.4,
+   "sep2025": null,
+   "yoyPct": 4.2,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "sep2026": 15.4,
+   "sep2025": null,
+   "yoyPct": 2.2,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "sep2026": 14.3,
+   "sep2025": null,
+   "yoyPct": 4.7,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "sep2026": 19.1,
+   "sep2025": 17.5,
+   "yoyPct": 8.9,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "sep2026": 15.2,
+   "sep2025": null,
+   "yoyPct": 2.2,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "sep2026": 15.7,
+   "sep2025": 16.0,
+   "yoyPct": -1.9,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "sep2026": 22.2,
+   "sep2025": 20.4,
+   "yoyPct": 8.7,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "sep2026": 29.9,
+   "sep2025": null,
+   "yoyPct": 5.6,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "sep2026": 16.5,
+   "sep2025": null,
+   "yoyPct": 6.4,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "sep2026": 16.3,
+   "sep2025": 14.7,
+   "yoyPct": 11.1,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "sep2026": 13.3,
+   "sep2025": null,
+   "yoyPct": -0.1,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "sep2026": 15.9,
+   "sep2025": null,
+   "yoyPct": 0.9,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "sep2026": 13.4,
+   "sep2025": 14.0,
+   "yoyPct": -4.4,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "sep2026": 24.8,
+   "sep2025": null,
+   "yoyPct": 4.4,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "sep2026": 17.7,
+   "sep2025": null,
+   "yoyPct": 6.8,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "sep2026": 15.0,
+   "sep2025": 13.8,
+   "yoyPct": 8.7,
+   "sep2025Basis": "published"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "sep2026": 16.2,
+   "sep2025": null,
+   "yoyPct": 0.7,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "sep2026": 19.4,
+   "sep2025": null,
+   "yoyPct": 4.2,
+   "sep2025Basis": "derived"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "sep2026": 15.0,
+   "sep2025": 15.0,
+   "yoyPct": -0.1,
+   "sep2025Basis": "published"
+  }
+ ]
+}
