@@ -77,7 +77,7 @@ export default function App() {
           <h2>Every state, {data.month}</h2>
           <p className="dim">
             Why do prices differ so much? Fuel mix, how much new power lines and plants cost, state policy, and fast-growing demand from big users
-            like data centers all feed into rates. On Dec 1, 2026, Congress sent the President a permitting overhaul (BAAJA, final House vote 249 to 176)
+            like data centers all feed into rates. On Dec 3, 2026, the President signed a permitting overhaul into law (BAAJA, which passed the House 249 to 176 on Dec 1)
             meant to speed up power lines and plants; whether it lowers bills will take years to show up here.
           </p>
           <div className="sorter" role="group" aria-label="Chart view">

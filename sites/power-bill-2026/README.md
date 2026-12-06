@@ -11,7 +11,7 @@ Nightly v1 built Dec 4, 2026. Draft for review; not deployed.
 | State residential prices, Sep 2026 and Sep 2025 (all 51) | EIA Table 5.6.A, https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a (read Dec 6, 2026) | Monthly |
 | Cross-check | ElectricRates.org Sep 2026 report, https://electricrates.org/states/report/2026-09/ (matched EIA on all 51 rows) | Monthly |
 | National 2026 and 2027 forecast | EIA Short-Term Energy Outlook, Nov 10, 2026 (next release Dec 8), https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php | Monthly |
-| Permitting bill status | OPB/NPR, Dec 2, 2026 | One time |
+| Permitting bill status | OPB/NPR, Dec 2, 2026 (House vote); White House fact sheet, Dec 3, 2026 (signed into law) | One time |
 
 Dec 6 check: every state row was replaced with EIA Table 5.6.A's two-decimal values (the original secondary figures matched after rounding), and the STEO figures were updated to the Nov 10 release (2025 actual is 17.2, not 17.3). Full details: `public/power-bill-2026_sources.xlsx` (rebuild with `python3 data/build_xlsx.py`).
 
