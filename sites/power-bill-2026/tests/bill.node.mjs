@@ -6,7 +6,7 @@ import { yearAgoPrice, monthlyCost, compare, extremes, steoGrowth, pct } from '.
 const st = (c) => data.states.find((s) => s.code === c);
 
 test('published year-ago price is used as is', () => {
-  assert.equal(yearAgoPrice(st('HI')), 39.5);
+  assert.equal(yearAgoPrice(st('HI')), 39.53);
 });
 
 test('derived year-ago price matches published ones within rounding', () => {
@@ -16,8 +16,8 @@ test('derived year-ago price matches published ones within rounding', () => {
   }
 });
 
-test('derived year-ago price for Virginia', () => {
-  assert.equal(yearAgoPrice(st('VA')), 16.6);
+test('Virginia year-ago price from EIA Table 5.6.A', () => {
+  assert.equal(yearAgoPrice(st('VA')), 16.61);
 });
 
 test('monthly cost: 900 kWh at 18.17 cents', () => {
@@ -26,10 +26,10 @@ test('monthly cost: 900 kWh at 18.17 cents', () => {
 
 test('Hawaii at 900 kWh pays about $79 more a month than a year ago', () => {
   const c = compare(st('HI'), 900, data.us, data.steo);
-  assert.equal(c.m26, 434.7);
-  assert.equal(c.m25, 355.5);
-  assert.equal(c.monthDiff, 79.2);
-  assert.equal(c.yearDiff, 950.4);
+  assert.equal(c.m26, 434.79);
+  assert.equal(c.m25, 355.77);
+  assert.equal(c.monthDiff, 79.02);
+  assert.equal(c.yearDiff, 948.24);
 });
 
 test('a falling state shows a negative difference', () => {
@@ -41,10 +41,11 @@ test('STEO growth 2026 to 2027 is about 2.7%', () => {
   assert.ok(Math.abs(steoGrowth(data.steo) - 0.0275) < 0.001);
 });
 
-test('extremes: Hawaii highest, Louisiana/Nevada/Tennessee lowest tier, Hawaii biggest rise', () => {
+test('extremes: Hawaii highest, Nevada lowest, Hawaii biggest rise', () => {
   const e = extremes(data.states);
   assert.equal(e.high.code, 'HI');
-  assert.equal(e.low.sep2026, 13.3);
+  assert.equal(e.low.code, 'NV');
+  assert.equal(e.low.sep2026, 13.25);
   assert.deepEqual(e.biggestRise.map((s) => s.code), ['HI', 'ID', 'ME']);
   assert.equal(e.biggestFall[0].code, 'CT');
 });

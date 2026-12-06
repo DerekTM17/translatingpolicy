@@ -1,14 +1,15 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-06",
  "month": "September 2026",
  "yearAgoMonth": "September 2025",
  "us": {
   "sep2026": 18.17,
+  "sep2025": 18.05,
   "yoyPct": 0.7
  },
  "steo": {
-  "release": "2026-10-06",
-  "res2025": 17.3,
+  "release": "2026-11-10",
+  "res2025": 17.2,
   "res2026": 18.2,
   "res2027": 18.7
  },
@@ -16,103 +17,103 @@
   {
    "code": "AL",
    "name": "Alabama",
-   "sep2026": 16.6,
-   "sep2025": null,
+   "sep2026": 16.64,
+   "sep2025": 16.4,
    "yoyPct": 1.5,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "AK",
    "name": "Alaska",
    "sep2026": 28.0,
-   "sep2025": null,
+   "sep2025": 27.22,
    "yoyPct": 2.9,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "AZ",
    "name": "Arizona",
-   "sep2026": 14.9,
-   "sep2025": 15.3,
+   "sep2026": 14.92,
+   "sep2025": 15.26,
    "yoyPct": -2.2,
    "sep2025Basis": "published"
   },
   {
    "code": "AR",
    "name": "Arkansas",
-   "sep2026": 14.5,
-   "sep2025": null,
+   "sep2026": 14.54,
+   "sep2025": 13.82,
    "yoyPct": 5.2,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "CA",
    "name": "California",
-   "sep2026": 30.9,
-   "sep2025": 31.9,
+   "sep2026": 30.86,
+   "sep2025": 31.89,
    "yoyPct": -3.2,
    "sep2025Basis": "published"
   },
   {
    "code": "CO",
    "name": "Colorado",
-   "sep2026": 17.9,
-   "sep2025": null,
+   "sep2026": 17.88,
+   "sep2025": 16.49,
    "yoyPct": 8.4,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "CT",
    "name": "Connecticut",
-   "sep2026": 27.1,
-   "sep2025": 30.4,
+   "sep2026": 27.09,
+   "sep2025": 30.41,
    "yoyPct": -10.9,
    "sep2025Basis": "published"
   },
   {
    "code": "DE",
    "name": "Delaware",
-   "sep2026": 18.9,
-   "sep2025": null,
+   "sep2026": 18.89,
+   "sep2025": 18.14,
    "yoyPct": 4.1,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "DC",
    "name": "District of Columbia",
-   "sep2026": 25.8,
-   "sep2025": 23.6,
+   "sep2026": 25.82,
+   "sep2025": 23.64,
    "yoyPct": 9.2,
    "sep2025Basis": "published"
   },
   {
    "code": "FL",
    "name": "Florida",
-   "sep2026": 14.7,
-   "sep2025": 15.8,
+   "sep2026": 14.74,
+   "sep2025": 15.77,
    "yoyPct": -6.5,
    "sep2025Basis": "published"
   },
   {
    "code": "GA",
    "name": "Georgia",
-   "sep2026": 16.3,
-   "sep2025": null,
+   "sep2026": 16.27,
+   "sep2025": 15.28,
    "yoyPct": 6.5,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "HI",
    "name": "Hawaii",
-   "sep2026": 48.3,
-   "sep2025": 39.5,
+   "sep2026": 48.31,
+   "sep2025": 39.53,
    "yoyPct": 22.2,
    "sep2025Basis": "published"
   },
   {
    "code": "ID",
    "name": "Idaho",
-   "sep2026": 14.4,
+   "sep2026": 14.39,
    "sep2025": 12.5,
    "yoyPct": 15.1,
    "sep2025Basis": "published"
@@ -120,200 +121,200 @@
   {
    "code": "IL",
    "name": "Illinois",
-   "sep2026": 19.1,
-   "sep2025": null,
+   "sep2026": 19.14,
+   "sep2025": 19.01,
    "yoyPct": 0.7,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "IN",
    "name": "Indiana",
-   "sep2026": 17.1,
-   "sep2025": null,
+   "sep2026": 17.05,
+   "sep2025": 16.99,
    "yoyPct": 0.4,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "IA",
    "name": "Iowa",
-   "sep2026": 15.0,
-   "sep2025": null,
+   "sep2026": 14.99,
+   "sep2025": 14.67,
    "yoyPct": 2.2,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "KS",
    "name": "Kansas",
-   "sep2026": 15.8,
-   "sep2025": null,
+   "sep2026": 15.83,
+   "sep2025": 15.06,
    "yoyPct": 5.1,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "KY",
    "name": "Kentucky",
-   "sep2026": 13.5,
-   "sep2025": null,
+   "sep2026": 13.54,
+   "sep2025": 13.4,
    "yoyPct": 1.0,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "LA",
    "name": "Louisiana",
-   "sep2026": 13.3,
-   "sep2025": null,
+   "sep2026": 13.33,
+   "sep2025": 12.33,
    "yoyPct": 8.1,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "ME",
    "name": "Maine",
-   "sep2026": 31.3,
-   "sep2025": 27.9,
+   "sep2026": 31.29,
+   "sep2025": 27.88,
    "yoyPct": 12.2,
    "sep2025Basis": "published"
   },
   {
    "code": "MD",
    "name": "Maryland",
-   "sep2026": 21.5,
-   "sep2025": null,
+   "sep2026": 21.54,
+   "sep2025": 21.1,
    "yoyPct": 2.1,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "MA",
    "name": "Massachusetts",
-   "sep2026": 31.0,
-   "sep2025": null,
+   "sep2026": 30.97,
+   "sep2025": 30.31,
    "yoyPct": 2.2,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "MI",
    "name": "Michigan",
-   "sep2026": 23.2,
-   "sep2025": 21.2,
+   "sep2026": 23.17,
+   "sep2025": 21.22,
    "yoyPct": 9.2,
    "sep2025Basis": "published"
   },
   {
    "code": "MN",
    "name": "Minnesota",
-   "sep2026": 17.4,
-   "sep2025": null,
+   "sep2026": 17.37,
+   "sep2025": 17.07,
    "yoyPct": 1.8,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "MS",
    "name": "Mississippi",
-   "sep2026": 14.5,
-   "sep2025": null,
+   "sep2026": 14.47,
+   "sep2025": 13.96,
    "yoyPct": 3.7,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "MO",
    "name": "Missouri",
-   "sep2026": 16.0,
-   "sep2025": null,
+   "sep2026": 16.01,
+   "sep2025": 15.62,
    "yoyPct": 2.5,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "MT",
    "name": "Montana",
-   "sep2026": 15.7,
-   "sep2025": null,
+   "sep2026": 15.69,
+   "sep2025": 14.64,
    "yoyPct": 7.2,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "NE",
    "name": "Nebraska",
-   "sep2026": 13.9,
-   "sep2025": null,
+   "sep2026": 13.87,
+   "sep2025": 13.46,
    "yoyPct": 3.0,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "NV",
    "name": "Nevada",
-   "sep2026": 13.3,
-   "sep2025": null,
+   "sep2026": 13.25,
+   "sep2025": 13.28,
    "yoyPct": -0.2,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "NH",
    "name": "New Hampshire",
-   "sep2026": 29.2,
-   "sep2025": null,
+   "sep2026": 29.17,
+   "sep2025": 27.74,
    "yoyPct": 5.2,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "NJ",
    "name": "New Jersey",
-   "sep2026": 24.6,
-   "sep2025": null,
+   "sep2026": 24.64,
+   "sep2025": 23.32,
    "yoyPct": 5.7,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "NM",
    "name": "New Mexico",
-   "sep2026": 17.0,
-   "sep2025": null,
+   "sep2026": 16.96,
+   "sep2025": 16.26,
    "yoyPct": 4.3,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "NY",
    "name": "New York",
-   "sep2026": 28.4,
-   "sep2025": null,
+   "sep2026": 28.42,
+   "sep2025": 27.28,
    "yoyPct": 4.2,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "NC",
    "name": "North Carolina",
-   "sep2026": 15.4,
-   "sep2025": null,
+   "sep2026": 15.41,
+   "sep2025": 15.08,
    "yoyPct": 2.2,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "ND",
    "name": "North Dakota",
-   "sep2026": 14.3,
-   "sep2025": null,
+   "sep2026": 14.29,
+   "sep2025": 13.65,
    "yoyPct": 4.7,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "OH",
    "name": "Ohio",
-   "sep2026": 19.1,
-   "sep2025": 17.5,
+   "sep2026": 19.09,
+   "sep2025": 17.53,
    "yoyPct": 8.9,
    "sep2025Basis": "published"
   },
   {
    "code": "OK",
    "name": "Oklahoma",
-   "sep2026": 15.2,
-   "sep2025": null,
+   "sep2026": 15.22,
+   "sep2025": 14.89,
    "yoyPct": 2.2,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "OR",
    "name": "Oregon",
-   "sep2026": 15.7,
-   "sep2025": 16.0,
+   "sep2026": 15.73,
+   "sep2025": 16.04,
    "yoyPct": -1.9,
    "sep2025Basis": "published"
   },
@@ -321,73 +322,73 @@
    "code": "PA",
    "name": "Pennsylvania",
    "sep2026": 22.2,
-   "sep2025": 20.4,
+   "sep2025": 20.43,
    "yoyPct": 8.7,
    "sep2025Basis": "published"
   },
   {
    "code": "RI",
    "name": "Rhode Island",
-   "sep2026": 29.9,
-   "sep2025": null,
+   "sep2026": 29.93,
+   "sep2025": 28.33,
    "yoyPct": 5.6,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "SC",
    "name": "South Carolina",
    "sep2026": 16.5,
-   "sep2025": null,
+   "sep2025": 15.51,
    "yoyPct": 6.4,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "SD",
    "name": "South Dakota",
-   "sep2026": 16.3,
-   "sep2025": 14.7,
+   "sep2026": 16.31,
+   "sep2025": 14.68,
    "yoyPct": 11.1,
    "sep2025Basis": "published"
   },
   {
    "code": "TN",
    "name": "Tennessee",
-   "sep2026": 13.3,
-   "sep2025": null,
+   "sep2026": 13.29,
+   "sep2025": 13.3,
    "yoyPct": -0.1,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "TX",
    "name": "Texas",
-   "sep2026": 15.9,
-   "sep2025": null,
+   "sep2026": 15.91,
+   "sep2025": 15.77,
    "yoyPct": 0.9,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "UT",
    "name": "Utah",
-   "sep2026": 13.4,
-   "sep2025": 14.0,
+   "sep2026": 13.41,
+   "sep2025": 14.03,
    "yoyPct": -4.4,
    "sep2025Basis": "published"
   },
   {
    "code": "VT",
    "name": "Vermont",
-   "sep2026": 24.8,
-   "sep2025": null,
+   "sep2026": 24.83,
+   "sep2025": 23.79,
    "yoyPct": 4.4,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "VA",
    "name": "Virginia",
-   "sep2026": 17.7,
-   "sep2025": null,
+   "sep2026": 17.74,
+   "sep2025": 16.61,
    "yoyPct": 6.8,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "WA",
@@ -400,24 +401,24 @@
   {
    "code": "WV",
    "name": "West Virginia",
-   "sep2026": 16.2,
-   "sep2025": null,
+   "sep2026": 16.23,
+   "sep2025": 16.11,
    "yoyPct": 0.7,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "WI",
    "name": "Wisconsin",
-   "sep2026": 19.4,
-   "sep2025": null,
+   "sep2026": 19.42,
+   "sep2025": 18.63,
    "yoyPct": 4.2,
-   "sep2025Basis": "derived"
+   "sep2025Basis": "published"
   },
   {
    "code": "WY",
    "name": "Wyoming",
-   "sep2026": 15.0,
-   "sep2025": 15.0,
+   "sep2026": 14.96,
+   "sep2025": 14.97,
    "yoyPct": -0.1,
    "sep2025Basis": "published"
   }

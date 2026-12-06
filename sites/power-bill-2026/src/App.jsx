@@ -68,7 +68,7 @@ export default function App() {
           </div>
           <p className="note">
             Estimate only: kWh times your state's average residential price. The average spreads fixed charges and taxes across every kWh sold,
-            so your utility's actual bill can differ. {st.sep2025Basis === 'derived' ? 'The year-ago price here is worked out from the published one-year change.' : ''}
+            so your utility's actual bill can differ.
             {' '}Looking ahead, EIA forecasts the national home price at {data.steo.res2027}{'¢'} in 2027, up from {data.steo.res2026}{'¢'} this year. If {st.name} rose the same share, this use would cost about {usd(c.next12Extra)} more over the next year. That is an illustration, not a forecast for your state.
           </p>
         </section>
@@ -77,7 +77,7 @@ export default function App() {
           <h2>Every state, {data.month}</h2>
           <p className="dim">
             Why do prices differ so much? Fuel mix, how much new power lines and plants cost, state policy, and fast-growing demand from big users
-            like data centers all feed into rates. Congress just sent the President a permitting overhaul (BAAJA, cleared Dec 1, House vote 249 to 176)
+            like data centers all feed into rates. On Dec 1, 2026, Congress sent the President a permitting overhaul (BAAJA, final House vote 249 to 176)
             meant to speed up power lines and plants; whether it lowers bills will take years to show up here.
           </p>
           <div className="sorter" role="group" aria-label="Chart view">
@@ -93,8 +93,7 @@ export default function App() {
             {sources.map((s) => <li key={s.id}><a href={s.url} target="_blank" rel="noreferrer">{s.label}</a>. <span className="dim-inline">{s.used}.</span></li>)}
           </ul>
           <p className="note">
-            Data as of {data.asOf}. State prices are rounded to 0.1 cent and come from a secondary summary of EIA data; they still need a line-by-line check against EIA Table 5.6.A before this page is published.
-            Year-ago prices: published for 15 states, otherwise price now divided by (1 + one-year change). Monthly cost = kWh x price. <a href="/power-bill-2026_sources.xlsx">Download the sources workbook</a>.
+            Data as of {data.asOf}. State and U.S. prices for September 2026 and September 2025 come straight from EIA Electric Power Monthly Table 5.6.A (2026 values are EIA preliminary estimates). One-year change = price now / price a year ago - 1. Monthly cost = kWh x price. <a href="/power-bill-2026_sources.xlsx">Download the sources workbook</a>.
           </p>
         </section>
       </main>

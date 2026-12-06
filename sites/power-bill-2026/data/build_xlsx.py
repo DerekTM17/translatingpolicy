@@ -50,9 +50,9 @@ sheet(wb, 'Sources', ['ID', 'Source', 'URL', 'Used for', 'Update cadence'],
       [[x['id'], x['label'], x['url'], x['used'], x['cadence']] for x in sources], [14, 60, 60, 60, 24])
 sheet(wb, 'Methodology', ['Item', 'Detail'], [
     ['Scope', 'Average residential retail price of electricity, 50 states and DC, September 2026 versus September 2025.'],
-    ['State prices', 'ElectricRates.org September 2026 report, which cites EIA Electric Power Monthly. Rounded to 0.1 cent. Secondary: verify each row against EIA Table 5.6.A before publishing.'],
+    ['State prices', 'EIA Electric Power Monthly Table 5.6.A, residential column, September 2026 and September 2025, cents per kWh to two decimals, read Dec 6, 2026. 2026 values are EIA preliminary estimates. ElectricRates.org rounded figures matched for all 51 rows (cross-check).'],
     ['U.S. figure', 'EIA Electric Power Monthly end-use update: 18.17 cents, +0.7%.'],
-    ['Year-ago price', 'Published where the source gives it (15 states); otherwise price now / (1 + one-year change), rounded to 0.1 cent.'],
+    ['Year-ago price', 'Published September 2025 value from EIA Table 5.6.A for every state. One-year change = Sep 2026 / Sep 2025 - 1, rounded to 0.1%.'],
     ['Monthly cost', 'kWh x price / 100. Average price already spreads fixed charges and taxes over all kWh, so real bills differ.'],
     ['2027 illustration', 'Applies the STEO national 2026 to 2027 growth to the state bill. Not a state forecast.'],
     ['As of', data['asOf']]], [18, 110])

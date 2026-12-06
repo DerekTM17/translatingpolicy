@@ -8,16 +8,16 @@ Nightly v1 built Dec 4, 2026. Draft for review; not deployed.
 | Data | Source | Cadence |
 |---|---|---|
 | U.S. residential price and change | EIA Electric Power Monthly end-use update, https://www.eia.gov/electricity/monthly/update/end-use.php | Monthly |
-| State residential prices (Sep 2026), one-year change, 15 published year-ago prices | ElectricRates.org Sep 2026 report, https://electricrates.org/states/report/2026-09/ (cites EIA Electric Power Monthly). **Secondary.** | Monthly |
-| Primary table to verify against | EIA Table 5.6.A, https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a | Monthly |
-| National 2026 and 2027 forecast | EIA Short-Term Energy Outlook, Oct 6, 2026, https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php | Monthly |
-| Permitting bill status | Holland and Knight alert, Dec 2026 | One time |
+| State residential prices, Sep 2026 and Sep 2025 (all 51) | EIA Table 5.6.A, https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a (read Dec 6, 2026) | Monthly |
+| Cross-check | ElectricRates.org Sep 2026 report, https://electricrates.org/states/report/2026-09/ (matched EIA on all 51 rows) | Monthly |
+| National 2026 and 2027 forecast | EIA Short-Term Energy Outlook, Nov 10, 2026 (next release Dec 8), https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php | Monthly |
+| Permitting bill status | OPB/NPR, Dec 2, 2026 | One time |
 
-EIA's site could not be reached from the build session's shell, and Table 5.6.A did not load through the fetch tool, so state rows come from the secondary summary and must be checked line by line before publishing. Full details: `public/power-bill-2026_sources.xlsx` (rebuild with `python3 data/build_xlsx.py`).
+Dec 6 check: every state row was replaced with EIA Table 5.6.A's two-decimal values (the original secondary figures matched after rounding), and the STEO figures were updated to the Nov 10 release (2025 actual is 17.2, not 17.3). Full details: `public/power-bill-2026_sources.xlsx` (rebuild with `python3 data/build_xlsx.py`).
 
 ## Method
 - Monthly cost = kWh x state average residential price / 100. The average price spreads fixed charges and taxes over all kWh, so this is an estimate.
-- Year-ago price = published value where available, else price now / (1 + one-year change), rounded to 0.1 cent.
+- Year-ago price = EIA's published September 2025 value; one-year change = now / year ago - 1.
 - 2027 line applies the national STEO growth (18.2 to 18.7 cents, about 2.7%) to the state bill. It is an illustration, not a state forecast.
 
 ## Run
