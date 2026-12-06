@@ -1,0 +1,17 @@
+{
+  "asOf": "2026-12-03",
+  "contributionsStart": { "year": 2026, "month": 7, "day": 4, "source": "irs-notice" },
+  "annualLimit": { "amount": 5000, "indexedAfter": 2027, "source": "irs-notice", "note": "Aggregate limit on contributions by parents, relatives, friends and employers. Indexed for inflation starting after 2027; this page holds it flat at $5,000." },
+  "employerLimit": { "amount": 2500, "countsTowardAnnualLimit": true, "taxFreeToEmployee": true, "source": "irs-notice" },
+  "seed": { "amount": 1000, "bornFrom": 2025, "bornThrough": 2028, "requires": "U.S. citizen with a valid Social Security number, and a parent or guardian must claim the account", "source": "treasury-autoenroll" },
+  "dellPledge": { "amount": 250, "maxAge": 10, "zipMedianIncomeBelow": 150000, "status": "pledged", "note": "Michael and Susan Dell pledged $6.25 billion for $250 each to 25 million children up to age 10 who are not eligible for the $1,000 seed, in ZIP codes with median income under $150,000.", "source": "joa-notice" },
+  "withdrawals": { "rule": "Generally no withdrawals before January 1 of the year the child turns 18; after that, traditional IRA rules generally apply.", "source": "irs-notice" },
+  "investments": { "rule": "Mutual funds or ETFs that track the S&P 500 or another index of mostly U.S. stocks.", "source": "irs-notice" },
+  "autoEnrollment": { "date": "2026-10-01", "children": "over 60 million", "rule": "Every eligible child under 18 with a valid Social Security number has an account ready to be claimed; a parent or guardian claims it in the official Trump Accounts app.", "source": "treasury-autoenroll" },
+  "returnScenarios": [
+    { "id": "low", "label": "Slow years", "rate": 0.04 },
+    { "id": "mid", "label": "Middle", "rate": 0.06 },
+    { "id": "high", "label": "Strong years", "rate": 0.08 }
+  ],
+  "returnNote": "Illustrative yearly returns chosen by translating.policy, before fees and inflation. Not a forecast. Stock index funds can and do lose money in some years."
+}
