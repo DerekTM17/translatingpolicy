@@ -1,0 +1,70 @@
+{
+  "asOf": "2026-12-02",
+  "taxYear": 2026,
+  "statuses": {
+    "single": "Single",
+    "mfj": "Married filing jointly",
+    "hoh": "Head of household",
+    "mfs": "Married filing separately"
+  },
+  "tax2026": {
+    "source": "rp2532",
+    "rates": [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37],
+    "standardDeduction": { "single": 16100, "mfj": 32200, "hoh": 24150, "mfs": 16100 },
+    "agedExtra": { "married": 1650, "unmarried": 2050 },
+    "upperBounds": {
+      "single": [12400, 50400, 105700, 201775, 256225, 640600],
+      "mfj": [24800, 100800, 211400, 403550, 512450, 768700],
+      "hoh": [17700, 67450, 105700, 201750, 256200, 640600],
+      "mfs": [12400, 50400, 105700, 201775, 256225, 384350]
+    }
+  },
+  "deductions": {
+    "tips": {
+      "label": "No tax on tips",
+      "cap": { "single": 25000, "mfj": 25000, "hoh": 25000, "mfs": 0 },
+      "phaseStart": { "single": 150000, "mfj": 300000, "hoh": 150000, "mfs": 0 },
+      "cutPer1000": 100,
+      "years": "2025 through 2028",
+      "sources": ["fs202503", "uiucTips", "sch1a"],
+      "rule": "Voluntary cash or charged tips in an occupation on the Treasury list, reported on a W-2, 1099 or Form 4137. Married couples must file jointly. SSN required."
+    },
+    "overtime": {
+      "label": "No tax on overtime",
+      "cap": { "single": 12500, "mfj": 25000, "hoh": 12500, "mfs": 0 },
+      "phaseStart": { "single": 150000, "mfj": 300000, "hoh": 150000, "mfs": 0 },
+      "cutPer1000": 100,
+      "years": "2025 through 2028",
+      "sources": ["fs202503", "uiucTips", "sch1a"],
+      "rule": "Only the overtime premium the Fair Labor Standards Act requires (the extra half in time and a half), not the whole overtime check. Married couples must file jointly. SSN required."
+    },
+    "carLoan": {
+      "label": "No tax on car loan interest",
+      "cap": { "single": 10000, "mfj": 10000, "hoh": 10000, "mfs": 10000 },
+      "phaseStart": { "single": 100000, "mfj": 200000, "hoh": 100000, "mfs": 100000 },
+      "cutPer1000": 200,
+      "years": "2025 through 2028",
+      "sources": ["fs202503", "trCar", "sch1a"],
+      "rule": "Interest on a loan taken out after Dec. 31, 2024, secured by a new (not used) personal vehicle with final assembly in the United States. Leases do not count. VIN goes on the return."
+    },
+    "senior": {
+      "label": "Senior deduction",
+      "perPerson": 6000,
+      "maxPeople": { "single": 1, "mfj": 2, "hoh": 1, "mfs": 0 },
+      "phaseStart": { "single": 75000, "mfj": 150000, "hoh": 75000, "mfs": 0 },
+      "cutPer1000": 60,
+      "years": "2025 through 2028",
+      "sources": ["fs202503", "fidSenior", "sch1a"],
+      "rule": "$6,000 for each person 65 or older by Dec. 31, on top of the regular extra standard deduction for age. Married couples must file jointly. SSN required."
+    }
+  },
+  "notes": {
+    "magi": "MAGI here is AGI as entered. The IRS adds back excluded foreign, Puerto Rico and American Samoa income; most filers have none.",
+    "phaseRounding": "Phaseouts are applied pro rata on each dollar over the start. Whether a partial $1,000 rounds up is not yet confirmed from the Schedule 1-A instructions.",
+    "carLoanMfs": "The IRS fact sheet states the file-jointly rule for tips, overtime and seniors but not for car loan interest, so married filing separately is allowed for car loan interest here. Unconfirmed."
+  },
+  "checks": {
+    "note": "2026 bracket base amounts computed from Rev. Proc. 2025-32 bracket tops, used by the tests to confirm the tax formula.",
+    "single": [1240, 5800, 17966, 41024, 58448]
+  }
+}
