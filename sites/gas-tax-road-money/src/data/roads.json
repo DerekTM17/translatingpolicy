@@ -1,0 +1,236 @@
+{
+ "checked": "2026-12-07",
+ "fuelTax": {
+  "gasolineCents": 18.4,
+  "dieselCents": 24.4,
+  "unchangedSince": 1993,
+  "url": "https://www.fhwa.dot.gov/ipd/value_capture/traditional_transportation_revenue/federal.aspx",
+  "stateAvgGasolineCents": 33.27,
+  "stateAvgDieselCents": 35.5,
+  "stateAvgAsOf": "January 2026",
+  "stateAvgUrl": "https://www.eia.gov/tools/FAQs/faq.php?id=10&t=5"
+ },
+ "extension": {
+  "law": "Surface Transportation Extension Act of 2026 (Pub. L. 119-103), as cited in FHWA Notice N 4510.916",
+  "start": "2026-10-01",
+  "end": "2026-12-11",
+  "days": 72,
+  "notice": "FHWA Notice N 4510.916, Oct 1, 2026",
+  "url": "https://highways.dot.gov/laws-regulations/directives/notices/n-4510916",
+  "xlsxUrl": "https://highways.dot.gov/sites/fhwa.dot.gov/files/Attachment%20to%20N4510.916.xlsx",
+  "authorizedTotal": 11207297065,
+  "annualizedTotal": 56814769844,
+  "apportionedTotal": 11206606654
+ },
+ "trustFund": {
+  "exhaustedYear": 2028,
+  "source": "CBO, The Highway Trust Fund, June 16, 2026",
+  "url": "https://www.cbo.gov/publication/62409"
+ },
+ "states": [
+  {
+   "name": "Alabama",
+   "extension": 214610392
+  },
+  {
+   "name": "Alaska",
+   "extension": 141837539
+  },
+  {
+   "name": "Arizona",
+   "extension": 206968426
+  },
+  {
+   "name": "Arkansas",
+   "extension": 146455537
+  },
+  {
+   "name": "California",
+   "extension": 1038238846
+  },
+  {
+   "name": "Colorado",
+   "extension": 152990595
+  },
+  {
+   "name": "Connecticut",
+   "extension": 142077382
+  },
+  {
+   "name": "Delaware",
+   "extension": 47850716
+  },
+  {
+   "name": "District of Columbia",
+   "extension": 45135214
+  },
+  {
+   "name": "Florida",
+   "extension": 535948980
+  },
+  {
+   "name": "Georgia",
+   "extension": 365247614
+  },
+  {
+   "name": "Hawaii",
+   "extension": 47843695
+  },
+  {
+   "name": "Idaho",
+   "extension": 80907937
+  },
+  {
+   "name": "Illinois",
+   "extension": 402175345
+  },
+  {
+   "name": "Indiana",
+   "extension": 269536387
+  },
+  {
+   "name": "Iowa",
+   "extension": 139020508
+  },
+  {
+   "name": "Kansas",
+   "extension": 106896810
+  },
+  {
+   "name": "Kentucky",
+   "extension": 187949033
+  },
+  {
+   "name": "Louisiana",
+   "extension": 198535138
+  },
+  {
+   "name": "Maine",
+   "extension": 52216810
+  },
+  {
+   "name": "Maryland",
+   "extension": 169989569
+  },
+  {
+   "name": "Massachusetts",
+   "extension": 171802584
+  },
+  {
+   "name": "Michigan",
+   "extension": 297831034
+  },
+  {
+   "name": "Minnesota",
+   "extension": 184456522
+  },
+  {
+   "name": "Mississippi",
+   "extension": 136810208
+  },
+  {
+   "name": "Missouri",
+   "extension": 267791850
+  },
+  {
+   "name": "Montana",
+   "extension": 116061549
+  },
+  {
+   "name": "Nebraska",
+   "extension": 81762265
+  },
+  {
+   "name": "Nevada",
+   "extension": 102717080
+  },
+  {
+   "name": "New Hampshire",
+   "extension": 46737510
+  },
+  {
+   "name": "New Jersey",
+   "extension": 282438475
+  },
+  {
+   "name": "New Mexico",
+   "extension": 103878791
+  },
+  {
+   "name": "New York",
+   "extension": 474820008
+  },
+  {
+   "name": "North Carolina",
+   "extension": 295023047
+  },
+  {
+   "name": "North Dakota",
+   "extension": 70228253
+  },
+  {
+   "name": "Ohio",
+   "extension": 379170170
+  },
+  {
+   "name": "Oklahoma",
+   "extension": 179401455
+  },
+  {
+   "name": "Oregon",
+   "extension": 141388404
+  },
+  {
+   "name": "Pennsylvania",
+   "extension": 464123273
+  },
+  {
+   "name": "Rhode Island",
+   "extension": 61863863
+  },
+  {
+   "name": "South Carolina",
+   "extension": 189418642
+  },
+  {
+   "name": "South Dakota",
+   "extension": 79773567
+  },
+  {
+   "name": "Tennessee",
+   "extension": 239037254
+  },
+  {
+   "name": "Texas",
+   "extension": 1103451667
+  },
+  {
+   "name": "Utah",
+   "extension": 98225170
+  },
+  {
+   "name": "Vermont",
+   "extension": 57410591
+  },
+  {
+   "name": "Virginia",
+   "extension": 287857410
+  },
+  {
+   "name": "Washington",
+   "extension": 191763869
+  },
+  {
+   "name": "West Virginia",
+   "extension": 123620013
+  },
+  {
+   "name": "Wisconsin",
+   "extension": 212842059
+  },
+  {
+   "name": "Wyoming",
+   "extension": 72467598
+  }
+ ]
+}
