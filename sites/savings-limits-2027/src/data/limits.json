@@ -1,0 +1,37 @@
+{
+  "source": {
+    "title": "IRS IR-2026-136, 401(k) limit increases to $25,500 for 2027; IRA limit remains $7,500 (Notice 2026-66)",
+    "url": "https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+    "released": "2026-11-12",
+    "checked": "2026-12-09"
+  },
+  "workplace": {
+    "note": "401(k), 403(b), governmental 457 plans and the federal Thrift Savings Plan",
+    "base": { "2026": 24500, "2027": 25500 },
+    "catchUp50": { "2026": 8000, "2027": 8500 },
+    "catchUp60to63": { "2026": null, "2027": 11750 }
+  },
+  "simple": {
+    "base": { "2026": 17000, "2027": 17500 },
+    "catchUp50": { "2026": 4000, "2027": 4000 },
+    "catchUp60to63": { "2026": 5250, "2027": 5250 }
+  },
+  "ira": {
+    "base": { "2026": 7500, "2027": 7500 },
+    "catchUp50": { "2026": 1100, "2027": 1100 }
+  },
+  "rothIraPhaseOut2027": {
+    "single": [158000, 173000],
+    "hoh": [158000, 173000],
+    "mfj": [250000, 260000],
+    "mfs": [0, 10000]
+  },
+  "rothIraPhaseOut2026": {
+    "single": [153000, 168000],
+    "hoh": [153000, 168000],
+    "mfj": [242000, 252000],
+    "mfs": [0, 10000]
+  },
+  "saversCreditIncomeLimit2027": { "mfj": 83000, "hoh": 62250, "single": 41500, "mfs": 41500 },
+  "saversCreditIncomeLimit2026": { "mfj": 80500, "hoh": 60375, "single": 40250, "mfs": 40250 }
+}

@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+@import './styles/tokens.css';
+
+/* Hub look: colors from tokens.css. This page's accent is the hub's --c-state green (savings). */
+:root { --c: var(--c-state); --c-rgb: var(--c-state-rgb); }
+body {
+  margin: 0;
+  background: radial-gradient(1200px 700px at 70% -10%, var(--void-mid), var(--void) 70%) fixed, var(--void);
+  color: var(--ink); font-family: var(--f-body); line-height: 1.6; min-height: 100vh;
+  --mx: 50%; --my: 30%;
+}
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background: radial-gradient(420px circle at var(--mx) var(--my), rgba(var(--glow-rgb), 0.10), transparent 60%); }
+#root { position: relative; z-index: 1; }
+.display { font-family: var(--f-display); }
+.mono { font-family: var(--f-mono); }
+.dim { color: var(--ink-dim); }
+.accent { color: var(--c); }
+.panel { background: rgba(var(--glow-rgb), 0.04); border: 1px solid var(--line); border-radius: 10px; }
+.field { background: var(--void); border: 1px solid var(--line); color: var(--ink); border-radius: 6px; padding: 8px 10px; width: 100%; font-family: var(--f-mono); }
+.field:focus-visible { outline: 2px solid var(--glow); outline-offset: 2px; }
+.lbl { font-family: var(--f-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-dim); }
+.src { color: var(--glow); text-decoration: none; border-bottom: 1px dashed rgba(var(--glow-rgb), .5); }

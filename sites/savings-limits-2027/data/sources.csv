@@ -1,0 +1,15 @@
+item,2026,2027,unit,source,notes
+401(k)/403(b)/457/TSP employee deferral limit,24500,25500,USD per year,IRS IR-2026-136,
+Catch-up age 50+,8000,8500,USD per year,IRS IR-2026-136,Total 34000 for 2027
+Catch-up ages 60 to 63,,11750,USD per year,IRS IR-2026-136,2026 value not in release; not shown
+IRA limit,7500,7500,USD per year,IRS IR-2026-136,Unchanged
+IRA catch-up age 50+,1100,1100,USD per year,IRS IR-2026-136,Unchanged
+Roth IRA phase-out single/HOH,153000-168000,158000-173000,USD MAGI,IRS IR-2026-136,
+Roth IRA phase-out married filing jointly,242000-252000,250000-260000,USD MAGI,IRS IR-2026-136,
+Roth IRA phase-out married filing separately,0-10000,0-10000,USD MAGI,IRS IR-2026-136,No cost of living adjustment
+Saver's credit ceiling married filing jointly,80500,83000,USD AGI,IRS IR-2026-136,
+Saver's credit ceiling head of household,60375,62250,USD AGI,IRS IR-2026-136,
+Saver's credit ceiling single/MFS,40250,41500,USD AGI,IRS IR-2026-136,
+SIMPLE limit,17000,17500,USD per year,IRS IR-2026-136,Stored for future use
+Source URL,,,,https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500,Checked 2026-12-09
+Method,,,,,Per paycheck = (limit minus planned yearly total) / pay periods; rounded to cents. Age is age at end of 2027.
