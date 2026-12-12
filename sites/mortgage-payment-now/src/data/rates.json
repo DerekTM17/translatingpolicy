@@ -1,0 +1,34 @@
+{
+  "checked": "2026-12-11",
+  "pmms": {
+    "weekOf": "2026-12-10",
+    "thirty": { "now": 7.23, "lastWeek": 7.21, "yearAgo": 6.22 },
+    "fifteen": { "now": 6.51, "lastWeek": 6.50, "yearAgo": 5.54 },
+    "note": "Weekly average rate on conventional, conforming, fully amortizing loans with 20% down and strong credit, from applications submitted to Freddie Mac. Published Thursdays at noon ET.",
+    "quote": "For the fourth week in a row, mortgage rates remain in a narrow range as markets continue to digest incoming economic data.",
+    "url": "https://www.freddiemac.com/pmms"
+  },
+  "fed": {
+    "decisionDate": "2026-12-09",
+    "lower": 4.0,
+    "upper": 4.25,
+    "change": 0.25,
+    "vote": "12-0",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  "loanLimits": {
+    "announced": "2026-11 (reported Nov 24, 2026)",
+    "baseline2027": 855400,
+    "baseline2026": 832750,
+    "ceiling2027": 1283100,
+    "ceiling2026": 1249125,
+    "akhiBaseline2027": 1283100,
+    "akhiCeiling2027": 1924650,
+    "countyListUrl": "https://www.fhfa.gov/document/d/cll/fullcountyloanlimitlist2027_hera-based_final_flat.xlsx",
+    "secondaryUrls": [
+      "https://www.housingwire.com/articles/fhfa-raises-2027-conforming-loan-limit-855400/",
+      "https://www.nahb.org/blog/2026/11/conforming-loan-limits"
+    ],
+    "verifiedAgainstFhfa": false
+  }
+}
