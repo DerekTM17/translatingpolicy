@@ -1,0 +1,25 @@
+{
+  "name": "va-disability-2027",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Your VA Disability Check 2027: the new VA compensation rates after the 3.6% COLA, in dollars for your rating and family.",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/*.node.mjs",
+    "build": "node scripts/check-data.mjs && vite build",
+    "preview": "vite preview",
+    "check-data": "node scripts/check-data.mjs"
+  },
+  "dependencies": {
+    "d3": "^7.9.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.1.0",
+    "vite": "^8.3.8"
+  }
+}
