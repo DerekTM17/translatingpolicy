@@ -115,7 +115,7 @@ export default function StateMap() {
     <section id="states" aria-labelledby="states-h" className="mt-16">
       <h2 id="states-h" className="h2">Is your state waiting until July?</h2>
       <p className="mt-2 max-w-2xl muted">
-        43 states and DC have to run the rule. CMS lets each one keep checking from January but hold off on cutting coverage until July 1, 2027. CMS asked states to decide by Dec 11, 2026, and has not said it will publish their answers, so we track public statements state by state.
+        43 states and DC have to run the rule. CMS lets each one keep checking from January but hold off on cutting coverage until July 1, 2027. The December 11 public tally was 31 jurisdictions opting in, 12 opting out and Alaska unannounced. These are public reports, not individualized coverage determinations or a CMS approval list.
       </p>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,620px)_1fr]">
