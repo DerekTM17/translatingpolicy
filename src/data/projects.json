@@ -52,16 +52,6 @@
     "accent": "war"
   },
   {
-    "id": "fundingcliff",
-    "title": "Funding Cliff Calendar",
-    "host": "fundingcliff.",
-    "url": "https://fundingcliff.translatingpolicy.com",
-    "status": "Live",
-    "description": "Money for many programs runs out in December. See what stops for you, and on which day, if Congress misses its two deadlines.",
-    "stat": "19 programs · 2 deadlines",
-    "accent": "cliff"
-  },
-  {
     "id": "medicaid",
     "title": "Medicaid Work Rule Countdown",
     "host": "medicaid.",
