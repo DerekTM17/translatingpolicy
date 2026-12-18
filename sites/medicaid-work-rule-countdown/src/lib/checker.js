@@ -119,11 +119,11 @@ export function evaluate(a, states) {
   const ex = (a.exemptions || []).filter((k) => k !== 'unsure');
   if (ex.length > 0) {
     const steps = [
-      'Your state may already know this from its records. If it asks, send proof such as a doctor note, a benefit letter, or a school or tribal record.',
+      'Your state should use available reliable records where possible. If it requests documentation, follow the notice and ask which forms of proof it accepts.',
     ];
     if (ex.includes('frail')) {
       steps.push(
-        'Since an Oct 29, 2026 court ruling, being in one of the medically frail groups should be enough. You should not also have to prove the condition limits your ability to work. CMS says it will appeal.',
+        'An Oct 29, 2026 court ruling struck down an additional functional-impairment test. Its scope and appeal status can affect implementation; ask your state agency how it verifies medical frailty.',
       );
     }
     return {

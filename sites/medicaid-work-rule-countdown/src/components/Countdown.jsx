@@ -2,7 +2,7 @@ import { daysUntil, formatDate, toDate } from '../lib/dates.js';
 
 const MILESTONES = [
   { date: '2026-12-11', label: 'States tell CMS if they will wait', note: 'CMS asked states to say by this date whether they will use the grace period.' },
-  { date: '2027-01-01', label: 'The rule starts', note: 'Every covered state must be checking work, school, or income by now.' },
+  { date: '2027-01-01', label: 'Federal implementation deadline', note: 'Applies to covered groups unless an approved implementation exemption applies. Coverage does not automatically end on this date.' },
   { date: '2027-06-30', label: 'The grace period ends', note: 'In states that took it, coverage can be cut for this rule after this day.' },
 ];
 

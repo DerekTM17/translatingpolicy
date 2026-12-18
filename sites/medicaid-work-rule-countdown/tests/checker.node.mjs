@@ -52,8 +52,8 @@ test('Nebraska does not promise a grace period or invent a January start', () =>
   assert.match(r.summary, /application or renewal/);
   assert.doesNotMatch(r.summary, /January/);
 });
-test('unannounced, undecided and leaning states have unconfirmed timing', () => {
-  for (const state of ['OH', 'WV', 'VA']) {
+test('unannounced or undecided states have unconfirmed timing', () => {
+  for (const state of ['AK']) {
     const r = evaluate({ ...base, state }, states);
     assert.equal(r.code, 'timing_unknown');
     assert.match(r.title, /isn’t confirmed/);
@@ -63,16 +63,22 @@ test('unannounced, undecided and leaning states have unconfirmed timing', () => 
 });
 test('waiver state adds caveat', () => {
   const r = evaluate({ ...base, state: 'WI' }, states);
-  assert.equal(r.code, 'timing_unknown');
+  assert.equal(r.code, 'protected');
   assert.equal(r.caveats.length, 1);
 });
 test('state data has 51 jurisdictions and 44 covered', () => {
   assert.equal(states.length, 51);
   assert.equal(states.filter((s) => s.coverage !== 'none').length, 44);
   assert.equal(states.filter((s) => s.coverage === 'none').length, 7);
+  assert.equal(states.filter((s) => s.holdHarmless === 'yes').length, 31);
+  assert.equal(states.filter((s) => s.holdHarmless === 'no').length, 12);
+  assert.equal(states.filter((s) => s.holdHarmless === 'not_announced').length, 1);
+  assert.ok(states.filter((s) => s.holdHarmless === 'yes').every(s => s.protectedThrough === '2027-06-30'));
+  for (const code of ['OH', 'WV', 'VA']) assert.equal(evaluate({...base, state: code}, states).code, 'protected');
 });
 test('daysUntil counts calendar days', () => {
   assert.equal(daysUntil('2026-12-11', new Date(2026, 10, 22, 23, 0)), 19);
   assert.equal(daysUntil('2027-01-01', new Date(2026, 11, 31, 1, 0)), 1);
+  assert.equal(daysUntil('2027-01-01', new Date(2026, 11, 18, 10, 0)), 14);
   assert.equal(daysUntil('2026-12-11', new Date(2026, 11, 12)), -1);
 });
