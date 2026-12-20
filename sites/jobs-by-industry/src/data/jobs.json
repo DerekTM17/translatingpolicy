@@ -1,0 +1,428 @@
+{
+  "asOf": "2026-12-06",
+  "release": {
+    "name": "The Employment Situation, November 2026",
+    "date": "2026-12-04",
+    "next": "2027-01-08",
+    "nextNote": "BLS release text: next report Friday, January 8, 2027, 8:30 a.m. ET.",
+    "months": [
+      "2025-11",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "preliminary": [
+      "2026-10",
+      "2026-11"
+    ],
+    "units": "thousands of jobs, seasonally adjusted"
+  },
+  "headline": {
+    "novChange": -6,
+    "unemploymentRate": 4.0,
+    "unemploymentRateYearAgo": 4.5,
+    "longTermShare": 28.0,
+    "longTermShareYearAgo": 24.4,
+    "sepRevisedTo": 3,
+    "sepFirstReported": 60,
+    "octRevisedTo": 144,
+    "octFirstReported": 165,
+    "sources": "Nov change, 4.0% rate, 28.0% long-term share and revisions quoted from the BLS release; year-ago 4.5% and 24.4% from Stateline (secondary)."
+  },
+  "prices": {
+    "cpi12mo": 3.4,
+    "period": "12 months ending August 2026",
+    "note": "BLS could not publish 12-month CPI changes for October 2026 because October 2025 prices were not collected during the 2025 funding lapse. November 2026 CPI comes out Dec 10, 2026.",
+    "url": "https://www.bls.gov/news.release/archives/cpi_09112026.htm"
+  },
+  "industries": [
+    {
+      "id": "total",
+      "name": "All jobs (total nonfarm)",
+      "plain": "Every payroll job outside farms",
+      "jobs": {
+        "2025-11": 158449,
+        "2026-09": 159071,
+        "2026-10": 159215,
+        "2026-11": 159209
+      },
+      "wageId": "private"
+    },
+    {
+      "id": "construction",
+      "name": "Construction",
+      "plain": "Builders, trades, contractors",
+      "jobs": {
+        "2025-11": 8279,
+        "2026-09": 8368,
+        "2026-10": 8364,
+        "2026-11": 8372
+      },
+      "wageId": "construction"
+    },
+    {
+      "id": "manufacturing",
+      "name": "Manufacturing",
+      "plain": "Factories and plants",
+      "jobs": {
+        "2025-11": 12593,
+        "2026-09": 12664,
+        "2026-10": 12684,
+        "2026-11": 12697
+      },
+      "wageId": "manufacturing"
+    },
+    {
+      "id": "mining",
+      "name": "Mining and logging",
+      "plain": "Mines, oil and gas fields, logging",
+      "jobs": {
+        "2025-11": 605,
+        "2026-09": 606,
+        "2026-10": 607,
+        "2026-11": 607
+      },
+      "wageId": "mining"
+    },
+    {
+      "id": "wholesale",
+      "name": "Wholesale trade",
+      "plain": "Distributors and suppliers",
+      "jobs": {
+        "2025-11": 6048.2,
+        "2026-09": 6075.9,
+        "2026-10": 6066.4,
+        "2026-11": 6064.0
+      },
+      "wageId": "wholesale"
+    },
+    {
+      "id": "retail",
+      "name": "Retail trade",
+      "plain": "Stores and online sellers",
+      "jobs": {
+        "2025-11": 15437.1,
+        "2026-09": 15484.2,
+        "2026-10": 15480.8,
+        "2026-11": 15475.1
+      },
+      "wageId": "retail"
+    },
+    {
+      "id": "transport",
+      "name": "Transportation and warehousing",
+      "plain": "Trucking, delivery, warehouses, airlines",
+      "jobs": {
+        "2025-11": 6560.2,
+        "2026-09": 6607.3,
+        "2026-10": 6632.2,
+        "2026-11": 6619.6
+      },
+      "wageId": "transport"
+    },
+    {
+      "id": "utilities",
+      "name": "Utilities",
+      "plain": "Power, gas and water companies",
+      "jobs": {
+        "2025-11": 603.8,
+        "2026-09": 610.6,
+        "2026-10": 610.4,
+        "2026-11": 610.0
+      },
+      "wageId": "utilities"
+    },
+    {
+      "id": "information",
+      "name": "Information",
+      "plain": "Media, telecom, software publishing",
+      "jobs": {
+        "2025-11": 2848,
+        "2026-09": 2736,
+        "2026-10": 2738,
+        "2026-11": 2739
+      },
+      "wageId": "information"
+    },
+    {
+      "id": "finance",
+      "name": "Financial activities",
+      "plain": "Banks, insurance, real estate",
+      "jobs": {
+        "2025-11": 9185,
+        "2026-09": 9079,
+        "2026-10": 9087,
+        "2026-11": 9082
+      },
+      "wageId": "finance"
+    },
+    {
+      "id": "professional",
+      "name": "Professional and business services",
+      "plain": "Offices, consulting, tech services, staffing",
+      "jobs": {
+        "2025-11": 22391,
+        "2026-09": 22514,
+        "2026-10": 22571,
+        "2026-11": 22588
+      },
+      "wageId": "professional"
+    },
+    {
+      "id": "healthcare",
+      "name": "Health care",
+      "plain": "Hospitals, clinics, nursing homes",
+      "jobs": {
+        "2025-11": 18265.4,
+        "2026-09": 18539.6,
+        "2026-10": 18581.1,
+        "2026-11": 18598.1
+      },
+      "wageId": "eduhealth"
+    },
+    {
+      "id": "social",
+      "name": "Social assistance",
+      "plain": "Child care, family and senior services",
+      "jobs": {
+        "2025-11": 5280.3,
+        "2026-09": 5400.0,
+        "2026-10": 5410.6,
+        "2026-11": 5418.1
+      },
+      "wageId": "eduhealth"
+    },
+    {
+      "id": "food",
+      "name": "Accommodation and food services",
+      "plain": "Restaurants, bars, hotels",
+      "jobs": {
+        "2025-11": 14271.6,
+        "2026-09": 14297.1,
+        "2026-10": 14282.5,
+        "2026-11": 14256.2
+      },
+      "wageId": "leisure"
+    },
+    {
+      "id": "leisure",
+      "name": "Leisure and hospitality (all)",
+      "plain": "Restaurants, hotels, arts, recreation",
+      "jobs": {
+        "2025-11": 16936,
+        "2026-09": 16964,
+        "2026-10": 16953,
+        "2026-11": 16922
+      },
+      "wageId": "leisure"
+    },
+    {
+      "id": "other",
+      "name": "Other services",
+      "plain": "Repair shops, salons, nonprofits",
+      "jobs": {
+        "2025-11": 6015,
+        "2026-09": 6041,
+        "2026-10": 6045,
+        "2026-11": 6045
+      },
+      "wageId": "other"
+    },
+    {
+      "id": "federal",
+      "name": "Federal government",
+      "plain": "Federal civilian workers",
+      "jobs": {
+        "2025-11": 2733,
+        "2026-09": 2679,
+        "2026-10": 2677,
+        "2026-11": 2670
+      },
+      "wageId": null
+    },
+    {
+      "id": "state",
+      "name": "State government",
+      "plain": "State agencies and universities",
+      "jobs": {
+        "2025-11": 5481,
+        "2026-09": 5481,
+        "2026-10": 5486,
+        "2026-11": 5484
+      },
+      "wageId": null
+    },
+    {
+      "id": "local",
+      "name": "Local government",
+      "plain": "Schools, police, cities and counties",
+      "jobs": {
+        "2025-11": 15145,
+        "2026-09": 15166,
+        "2026-10": 15166,
+        "2026-11": 15163
+      },
+      "wageId": null
+    }
+  ],
+  "wages": {
+    "private": {
+      "row": "Total private",
+      "hourly": {
+        "2025-11": 37.0,
+        "2026-09": 37.88,
+        "2026-10": 38.02,
+        "2026-11": 38.1
+      }
+    },
+    "construction": {
+      "row": "Construction",
+      "hourly": {
+        "2025-11": 40.27,
+        "2026-09": 41.61,
+        "2026-10": 41.96,
+        "2026-11": 42.11
+      }
+    },
+    "manufacturing": {
+      "row": "Manufacturing",
+      "hourly": {
+        "2025-11": 35.99,
+        "2026-09": 37.07,
+        "2026-10": 37.29,
+        "2026-11": 37.33
+      }
+    },
+    "mining": {
+      "row": "Mining and logging",
+      "hourly": {
+        "2025-11": 40.7,
+        "2026-09": 42.24,
+        "2026-10": 42.37,
+        "2026-11": 42.52
+      }
+    },
+    "wholesale": {
+      "row": "Wholesale trade",
+      "hourly": {
+        "2025-11": 39.25,
+        "2026-09": 39.98,
+        "2026-10": 40.05,
+        "2026-11": 40.05
+      }
+    },
+    "retail": {
+      "row": "Retail trade",
+      "hourly": {
+        "2025-11": 25.91,
+        "2026-09": 26.45,
+        "2026-10": 26.55,
+        "2026-11": 26.53
+      }
+    },
+    "transport": {
+      "row": "Transportation and warehousing",
+      "hourly": {
+        "2025-11": 32.09,
+        "2026-09": 32.67,
+        "2026-10": 32.73,
+        "2026-11": 32.77
+      }
+    },
+    "utilities": {
+      "row": "Utilities",
+      "hourly": {
+        "2025-11": 53.74,
+        "2026-09": 56.31,
+        "2026-10": 56.46,
+        "2026-11": 57.06
+      }
+    },
+    "information": {
+      "row": "Information",
+      "hourly": {
+        "2025-11": 53.46,
+        "2026-09": 55.93,
+        "2026-10": 55.65,
+        "2026-11": 55.58
+      }
+    },
+    "finance": {
+      "row": "Financial activities",
+      "hourly": {
+        "2025-11": 48.4,
+        "2026-09": 49.68,
+        "2026-10": 49.77,
+        "2026-11": 49.92
+      }
+    },
+    "professional": {
+      "row": "Professional and business services",
+      "hourly": {
+        "2025-11": 44.92,
+        "2026-09": 46.09,
+        "2026-10": 46.16,
+        "2026-11": 46.23
+      }
+    },
+    "eduhealth": {
+      "row": "Private education and health services",
+      "hourly": {
+        "2025-11": 36.12,
+        "2026-09": 36.66,
+        "2026-10": 36.82,
+        "2026-11": 36.94
+      }
+    },
+    "leisure": {
+      "row": "Leisure and hospitality",
+      "hourly": {
+        "2025-11": 23.17,
+        "2026-09": 23.84,
+        "2026-10": 23.92,
+        "2026-11": 23.96
+      }
+    },
+    "other": {
+      "row": "Other services",
+      "hourly": {
+        "2025-11": 33.57,
+        "2026-09": 34.35,
+        "2026-10": 34.45,
+        "2026-11": 34.57
+      }
+    }
+  },
+  "sources": [
+    {
+      "label": "BLS Employment Situation news release, Nov 2026 (Dec 4, 2026)",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "cadence": "Monthly, first Friday"
+    },
+    {
+      "label": "BLS Table B-1, employees on nonfarm payrolls by industry (Nov 2026)",
+      "url": "https://www.bls.gov/news.release/empsit.t17.htm",
+      "cadence": "Monthly, first Friday"
+    },
+    {
+      "label": "BLS Table B-3, average hourly and weekly earnings by industry (Nov 2026)",
+      "url": "https://www.bls.gov/news.release/empsit.t19.htm",
+      "cadence": "Monthly, first Friday"
+    },
+    {
+      "label": "BLS CPI release for August 2026 (Sept 11, 2026)",
+      "url": "https://www.bls.gov/news.release/archives/cpi_09112026.htm",
+      "cadence": "Monthly"
+    },
+    {
+      "label": "BLS CPI release for October 2026 (Nov 10, 2026), note on missing 12-month changes",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "cadence": "Monthly"
+    },
+    {
+      "label": "Stateline, Dec 4, 2026, for year-ago unemployment rate (4.5%) and long-term share (24.4%) only (secondary, check against BLS)",
+      "url": "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/",
+      "cadence": "One time"
+    }
+  ]
+}
