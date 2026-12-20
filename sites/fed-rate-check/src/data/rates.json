@@ -1,0 +1,19 @@
+{
+  "checked": "2026-12-05",
+  "meeting": { "dates": "December 8-9, 2026", "decisionDate": "2026-12-09", "decisionTimeET": "2:00 p.m.", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" },
+  "fedFunds": {
+    "lower": 3.75, "upper": 4.00,
+    "since": "2026-09-16",
+    "note": "Raised 1/4 point to 3-3/4 to 4 percent on Sept 16, 2026 (vote 12-0); held on Oct 28, 2026 (vote 10-2, Cook and Hammack wanted another 1/4 point).",
+    "urls": ["https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm", "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"]
+  },
+  "minutesSignal": { "text": "Almost all participants judged that further action to raise the target range would likely be appropriate; a couple said more than 25 basis points could be considered at the next meeting if inflation data were unfavorable.", "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm" },
+  "prime": { "value": 7.00, "asOf": "2026-12-03", "url": "https://www.federalreserve.gov/releases/h15/" },
+  "effectiveFedFunds": { "value": 3.89, "asOf": "2026-12-03", "url": "https://www.federalreserve.gov/releases/h15/" },
+  "creditCard": { "assessedInterest": 22.36, "allAccounts": 21.19, "period": "Q3 2026 (preliminary)", "release": "2026-11-06", "url": "https://www.federalreserve.gov/releases/g19/current/default.htm" },
+  "scenarios": [
+    { "id": "hold", "label": "Hold", "change": 0 },
+    { "id": "q", "label": "+1/4 point", "change": 0.25 },
+    { "id": "h", "label": "+1/2 point", "change": 0.5 }
+  ]
+}
