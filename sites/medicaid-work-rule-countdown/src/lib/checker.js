@@ -69,9 +69,9 @@ function coverageTiming(st) {
  * @param {'adult'|'other'|'unsure'|''} a.group
  * @param {string[]} a.exemptions keys from EXEMPTIONS, plus 'unsure'
  * @param {string[]} a.activities keys from ACTIVITIES, plus 'unsure'
- * @param {Array<{code:string,name:string,coverage:string,holdHarmless:string,protectedThrough?:string}>} states
+ * @param {Array<{code:string,name:string,coverage:string,holdHarmless:string,protectedThrough?:string,implementationDelayedThrough?:string}>} states
  */
-export function evaluate(a, states) {
+export function evaluate(a, states, today) {
   const st = states.find((s) => s.code === a.state);
   if (!st || !a.age || !a.medicare || !a.group) {
     return { code: 'incomplete', title: 'Answer the questions above to see a result.', caveats: [] };
@@ -116,14 +116,25 @@ export function evaluate(a, states) {
     };
   }
 
+  if (st.implementationDelayedThrough && today && today <= st.implementationDelayedThrough) {
+    return {
+      code: 'protected',
+      title: st.name + ' has a delayed start for the work rule.',
+      summary: 'You do not need to meet or report these work hours through ' +
+        GRACE_DATE.format(new Date(st.implementationDelayedThrough + 'T00:00:00Z')) +
+        '. Keep responding to other Medicaid notices and renewal requests.',
+      caveats,
+    };
+  }
+
   const ex = (a.exemptions || []).filter((k) => k !== 'unsure');
   if (ex.length > 0) {
     const steps = [
-      'Your state may already know this from its records. If it asks, send proof such as a doctor note, a benefit letter, or a school or tribal record.',
+      'Your state should use available reliable records where possible. If it requests documentation, follow the notice and ask which forms of proof it accepts.',
     ];
     if (ex.includes('frail')) {
       steps.push(
-        'Since an Oct 29, 2026 court ruling, being in one of the medically frail groups should be enough. You should not also have to prove the condition limits your ability to work. CMS says it will appeal.',
+        'An Oct 29, 2026 court ruling struck down an additional functional-impairment test. Its scope and appeal status can affect implementation; ask your state agency how it verifies medical frailty.',
       );
     }
     return {
@@ -163,7 +174,12 @@ export function evaluate(a, states) {
       caveats,
     };
   }
-  const timing = coverageTiming(st);
+  const end = st.implementationDelayedThrough || st.protectedThrough;
+  const timing = end && today > end ? {
+    code: 'timing_unknown',
+    title: 'The previously reported protection period has ended.',
+    summary: 'Check your latest Medicaid notice or contact your state agency to confirm what applies to your application or renewal.',
+  } : coverageTiming(st);
   return {
     ...timing,
     steps: [
