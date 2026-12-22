@@ -97,12 +97,22 @@
     ]
   },
   {
+    "date": "2026-12-21",
+    "kind": "state",
+    "label": "Alaska announces approved delay",
+    "detail": "Alaska’s new work and reporting requirements are scheduled to start July 1, 2027. Other Medicaid changes still take effect in January.",
+    "sources": [
+      "ak-delay"
+    ]
+  },
+  {
     "date": "2027-01-01",
     "kind": "deadline",
-    "label": "Rule starts",
-    "detail": "Every state that has to run the rule must have it in place by now.",
+    "label": "General implementation deadline",
+    "detail": "States covered by the rule must start by this date unless they have an approved delay, as Alaska does.",
     "sources": [
-      "cms-factsheet"
+      "cms-factsheet",
+      "ak-delay"
     ]
   },
   {

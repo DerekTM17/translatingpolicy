@@ -69,9 +69,9 @@ function coverageTiming(st) {
  * @param {'adult'|'other'|'unsure'|''} a.group
  * @param {string[]} a.exemptions keys from EXEMPTIONS, plus 'unsure'
  * @param {string[]} a.activities keys from ACTIVITIES, plus 'unsure'
- * @param {Array<{code:string,name:string,coverage:string,holdHarmless:string,protectedThrough?:string}>} states
+ * @param {Array<{code:string,name:string,coverage:string,holdHarmless:string,protectedThrough?:string,implementationDelayedThrough?:string}>} states
  */
-export function evaluate(a, states) {
+export function evaluate(a, states, today) {
   const st = states.find((s) => s.code === a.state);
   if (!st || !a.age || !a.medicare || !a.group) {
     return { code: 'incomplete', title: 'Answer the questions above to see a result.', caveats: [] };
@@ -112,6 +112,17 @@ export function evaluate(a, states) {
       code: 'not_applicable',
       title: 'Likely does not apply: the rule targets the low-income adult group.',
       summary: 'If you get Medicaid for another reason, such as a disability, a pregnancy, or as a parent in a lower income group, the rule is not aimed at you. Your state notice will say which group you are in.',
+      caveats,
+    };
+  }
+
+  if (st.implementationDelayedThrough && today && today <= st.implementationDelayedThrough) {
+    return {
+      code: 'protected',
+      title: st.name + ' has a delayed start for the work rule.',
+      summary: 'You do not need to meet or report these work hours through ' +
+        GRACE_DATE.format(new Date(st.implementationDelayedThrough + 'T00:00:00Z')) +
+        '. Keep responding to other Medicaid notices and renewal requests.',
       caveats,
     };
   }
@@ -163,7 +174,12 @@ export function evaluate(a, states) {
       caveats,
     };
   }
-  const timing = coverageTiming(st);
+  const end = st.implementationDelayedThrough || st.protectedThrough;
+  const timing = end && today > end ? {
+    code: 'timing_unknown',
+    title: 'The previously reported protection period has ended.',
+    summary: 'Check your latest Medicaid notice or contact your state agency to confirm what applies to your application or renewal.',
+  } : coverageTiming(st);
   return {
     ...timing,
     steps: [

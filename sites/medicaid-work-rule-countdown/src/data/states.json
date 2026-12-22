@@ -4,16 +4,18 @@
     "name": "Alaska",
     "row": 0,
     "col": 0,
-    "checked": "2026-12-18",
+    "checked": "2026-12-22",
     "coverage": "expansion",
-    "holdHarmless": "not_announced",
-    "note": "No public hold harmless decision reported as of Dec 11. Alaska has requested a good-faith waiver; a request does not establish approval.",
+    "holdHarmless": "delayed",
+    "note": "Alaska received federal approval to start July 1, 2027. During the delay, you do not need to meet or report the new work hours. Other Medicaid eligibility rules still apply.",
     "sources": [
+      "ak-delay",
       "kff-expansion",
       "smd-26-006",
       "kff-hh-dec",
       "naco-hh-dec"
-    ]
+    ],
+    "implementationDelayedThrough": "2027-06-30"
   },
   {
     "code": "ME",

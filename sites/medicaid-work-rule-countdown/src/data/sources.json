@@ -214,5 +214,14 @@
     "type": "Secondary (association)",
     "url": "https://www.naco.org/news/cms-announces-optional-six-month-delay-medicaid-work-requirement-implementation",
     "usedFor": "Cross-check of named states opting in or out as of Dec 11."
+  },
+  {
+    "id": "ak-delay",
+    "title": "H.R. 1 Medicaid frequently asked questions — work and community engagement update",
+    "date": "2026-12-21",
+    "publisher": "Alaska Department of Health",
+    "type": "Primary (state agency)",
+    "url": "https://health.alaska.gov/en/education/hr-1-ak-impacts/hr-1-medicaid-frequently-asked-questions/",
+    "usedFor": "Federal approval of Alaska’s delay through June 30, 2027 and reporting rules during the delay."
   }
 ]

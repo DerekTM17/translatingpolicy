@@ -5,6 +5,7 @@ import sources from '../data/sources.json';
 import { formatDate } from '../lib/dates.js';
 
 export const HH_LABELS = {
+  delayed: 'Approved delay until July 1, 2027',
   yes: 'Using the grace period',
   leaning: 'Leaning toward the grace period',
   no: 'Not using the grace period',
@@ -13,8 +14,9 @@ export const HH_LABELS = {
   'n/a': 'Rule does not apply',
 };
 
-const ORDER = ['yes', 'leaning', 'undecided', 'not_announced', 'no', 'n/a'];
+const ORDER = ['yes', 'delayed', 'leaning', 'undecided', 'not_announced', 'no', 'n/a'];
 const COLOR_VAR = {
+  delayed: 'var(--hh-leaning)',
   yes: 'var(--hh-yes)',
   leaning: 'var(--hh-leaning)',
   no: 'var(--hh-no)',
@@ -115,7 +117,7 @@ export default function StateMap() {
     <section id="states" aria-labelledby="states-h" className="mt-16">
       <h2 id="states-h" className="h2">Is your state waiting until July?</h2>
       <p className="mt-2 max-w-2xl muted">
-        43 states and DC have to run the rule. CMS lets each one keep checking from January but hold off on cutting coverage until July 1, 2027. The December 11 public tally was 31 jurisdictions opting in, 12 opting out and Alaska unannounced. These are public reports, not individualized coverage determinations or a CMS approval list.
+        The rule covers 43 states and DC. As of December 11, 31 jurisdictions reported choosing a grace period and 12 reported declining it. During the grace period, states still check compliance. Alaska announced a separate federal delay on December 21. Its new checks start July 1, 2027. Follow your state’s notices for your own case.
       </p>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,620px)_1fr]">
@@ -128,7 +130,7 @@ export default function StateMap() {
             aria-label="Tile map of states by hold harmless status. Select a state for details."
           />
           <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
-            {ORDER.map((k) => (
+            {ORDER.filter(k => counts.has(k)).map((k) => (
               <li key={k} className="flex items-center gap-2">
                 <span
                   className="inline-block h-4 w-4"
