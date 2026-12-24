@@ -49,10 +49,10 @@ function Checks({ items, values, onChange, unsureLabel }) {
   );
 }
 
-export default function Checker() {
+export default function Checker({ today }) {
   const [a, setA] = useState(EMPTY);
   const set = (k) => (v) => setA((prev) => ({ ...prev, [k]: v }));
-  const result = useMemo(() => evaluate(a, states), [a]);
+  const result = useMemo(() => evaluate(a, states, today), [a, today]);
   const st = states.find((s) => s.code === a.state);
   const covered = st && st.coverage !== 'none';
   const showRest = covered && a.age === '19to64' && a.medicare && a.medicare !== 'yes' && a.group && a.group !== 'other';
