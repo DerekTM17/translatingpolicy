@@ -1,3 +1,5 @@
+import { DISABILITY_DURATION } from '../lib/checker.js';
+
 const ITEMS = [
   {
     q: 'Who exactly is covered?',
@@ -18,6 +20,10 @@ const ITEMS = [
   {
     q: 'What are the optional hardship exceptions?',
     a: 'States may excuse people for a short time if they are getting inpatient hospital or nursing home care, live in a county with a federal disaster declaration, live in a county with unemployment at or above 8% or 1.5 times the national rate, or must travel far for care for a serious condition. Each state decides which of these to offer.',
+  },
+  {
+    q: 'How does the rule define disability?',
+    a: `One exemption covers legal blindness or a medically documented disability that prevents substantial paid work and ${DISABILITY_DURATION}. Other medical exemptions can apply even if you do not meet this test. Ask your state Medicaid agency to screen you if you are not sure.`,
   },
   {
     q: 'What did the court change?',

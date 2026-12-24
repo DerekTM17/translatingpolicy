@@ -223,5 +223,25 @@
     "type": "Primary (state agency)",
     "url": "https://health.alaska.gov/en/education/hr-1-ak-impacts/hr-1-medicaid-frequently-asked-questions/",
     "usedFor": "Federal approval of Alaska’s delay through June 30, 2027 and reporting rules during the delay."
+  },
+  {
+    "id": "cms-frailty-deck",
+    "title": "Implementing the Medical Frailty Exemption (community engagement)",
+    "publisher": "CMS, Medicaid.gov",
+    "date": "2026",
+    "type": "Primary (federal guidance)",
+    "url": "https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement/ImplementingMedicalFrailtyDeck.pdf",
+    "usedFor": "The five medically frail groups in section 1902(xx)(9)(A)(ii), including blind or disabled under SSA section 1614 and a disability that significantly impairs activities of daily living; states verify with reliable data, may accept a signed statement before 2028, and recheck every 12 months",
+    "checked": "2026-11-29"
+  },
+  {
+    "id": "ssa-1614",
+    "title": "Social Security Act section 1614 (definition of blind and disabled)",
+    "publisher": "Social Security Administration",
+    "date": "Current text",
+    "type": "Primary (federal statute)",
+    "url": "https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm",
+    "usedFor": "Defines blindness separately and adult disability as a medically determinable impairment preventing substantial gainful activity that has lasted or is expected to last at least 12 consecutive months, or is expected to result in death",
+    "checked": "2026-11-29"
   }
 ]
