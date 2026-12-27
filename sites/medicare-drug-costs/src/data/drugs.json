@@ -1,0 +1,25 @@
+{
+  "source": "CMS negotiated prices for initial price applicability year 2027, as tabulated by NORC (medicarenegotiation_prices-ipay2027-final-508.pdf). List prices are 2024 wholesale acquisition cost for a 30-day supply.",
+  "savings": {
+    "medicareNetSavings2024Basis": 12000000000,
+    "medicareNetSavingsPct": 44,
+    "outOfPocketSavings2027": 685000000
+  },
+  "drugs": [
+    { "name": "Ozempic; Rybelsus; Wegovy", "treats": "Type 2 diabetes, heart disease, obesity", "list": 959, "negotiated": 274 },
+    { "name": "Trelegy Ellipta", "treats": "Asthma, COPD", "list": 654, "negotiated": 175 },
+    { "name": "Xtandi", "treats": "Prostate cancer", "list": 13480, "negotiated": 7004 },
+    { "name": "Pomalyst", "treats": "Multiple myeloma, Kaposi sarcoma", "list": 21744, "negotiated": 8650 },
+    { "name": "Ofev", "treats": "Idiopathic pulmonary fibrosis", "list": 12622, "negotiated": 6350 },
+    { "name": "Ibrance", "treats": "Breast cancer", "list": 15741, "negotiated": 7871 },
+    { "name": "Linzess", "treats": "Chronic constipation, IBS-C", "list": 539, "negotiated": 136 },
+    { "name": "Calquence", "treats": "Chronic lymphocytic leukemia, mantle cell lymphoma", "list": 14228, "negotiated": 8600 },
+    { "name": "Austedo; Austedo XR", "treats": "Huntington's chorea, tardive dyskinesia", "list": 6623, "negotiated": 4093 },
+    { "name": "Breo Ellipta", "treats": "Asthma, COPD", "list": 397, "negotiated": 67 },
+    { "name": "Xifaxan", "treats": "Hepatic encephalopathy, IBS-D", "list": 2696, "negotiated": 1000 },
+    { "name": "Vraylar", "treats": "Bipolar I, major depression, schizophrenia", "list": 1376, "negotiated": 770 },
+    { "name": "Tradjenta", "treats": "Type 2 diabetes", "list": 488, "negotiated": 78 },
+    { "name": "Janumet; Janumet XR", "treats": "Type 2 diabetes", "list": 526, "negotiated": 80 },
+    { "name": "Otezla; Otezla XR", "treats": "Psoriasis, psoriatic arthritis, Behcet's oral ulcers", "list": 4722, "negotiated": 1650 }
+  ]
+}

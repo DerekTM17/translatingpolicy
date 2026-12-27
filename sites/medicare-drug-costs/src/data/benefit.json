@@ -1,0 +1,30 @@
+{
+  "asOf": "2026-11-29",
+  "openEnrollmentEnds": "2026-12-07",
+  "effectiveDate": "2027-01-01",
+  "years": {
+    "2026": {
+      "deductible": 615,
+      "outOfPocketCap": 2100,
+      "coinsurance": 0.25,
+      "avgStandalonePremium": 35.09,
+      "avgMaPdDrugPremium": 11.32,
+      "baseBeneficiaryPremium": 38.99
+    },
+    "2027": {
+      "deductible": 700,
+      "outOfPocketCap": 2400,
+      "coinsurance": 0.25,
+      "avgStandalonePremium": 36.00,
+      "avgMaPdDrugPremium": 7.00,
+      "baseBeneficiaryPremium": 41.33
+    }
+  },
+  "insulinMonthlyCap": 35,
+  "notes": {
+    "deductible2027": "CMS Retiree Drug Subsidy 2027 cost threshold ($700), which by statute equals the Part D standard deductible; AP (Oct 15, 2026) reports $615 to $700.",
+    "cap2027": "Reported by AP (Oct 15, 2026) and Kiplinger (Oct 7, 2026). Primary table is Attachment V of the CY 2027 Rate Announcement, which this run could not read in full. Consistent with $2,100 x (700 / 615) rounded. Verify before publishing.",
+    "premiums": "CMS press release Sep 28, 2026: standalone PDP average $35.09 (2026) to a projected $36 (2027); MA-PD drug premium $11.32 to a projected $7 after rebates.",
+    "bbp": "CMS July 28, 2026 Part C and D announcement (Office of the Actuary): BBP $38.99 x 1.06 = $41.33, the 6% cap on BBP growth."
+  }
+}
