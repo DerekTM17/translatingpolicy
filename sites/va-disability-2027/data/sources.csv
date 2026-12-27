@@ -1,0 +1,16 @@
+rating,household,rate_2025_12_01,rate_2026_12_01,monthly_change,source,notes
+10,any,180.42,186.92,6.50,VA.gov current and past rates,Dependents not paid below 30%
+20,any,356.66,369.50,12.84,VA.gov current and past rates,Dependents not paid below 30%
+30,veteran alone,552.47,572.36,19.89,VA.gov current and past rates,
+40,veteran alone,795.84,824.49,28.65,VA.gov current and past rates,
+50,veteran alone,1132.90,1173.68,40.78,VA.gov current and past rates,
+60,veteran alone,1435.02,1486.68,51.66,VA.gov current and past rates,
+70,veteran alone,1808.45,1873.55,65.10,VA.gov current and past rates,
+80,veteran alone,2102.15,2177.83,75.68,VA.gov current and past rates,
+90,veteran alone,2362.30,2447.34,85.04,VA.gov current and past rates,
+100,veteran alone,3938.58,4080.37,141.79,VA.gov current and past rates,
+70,spouse and 1 child,2074.45,2148.55,74.10,VA.gov current and past rates,Full household tables in src/data/rates.json
+100,spouse and 1 child,4318.99,4474.47,155.48,VA.gov current and past rates,
+Source URL (current),,,,,https://www.va.gov/disability/compensation-rates/veteran-rates/,Effective 2026-12-01; checked 2026-12-12
+Source URL (past),,,,,https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/,Effective 2025-12-01; checked 2026-12-12
+Method,,,,,,Monthly = VA basic rate for rating and household + per extra child under 18 + per child 18 to 23 in school + spouse Aid and Attendance. Yearly = monthly change x 12. Combined rating per 38 CFR 4.25 rounding each step to a whole number then to the nearest 10; no bilateral factor.

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "current": { "title": "VA.gov: Current Veterans disability compensation rates (effective December 1, 2026)", "url": "https://www.va.gov/disability/compensation-rates/veteran-rates/", "effective": "2026-12-01" },
+    "previous": { "title": "VA.gov: Past rates, Veterans disability compensation (effective December 1, 2025)", "url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/", "effective": "2025-12-01" },
+    "checked": "2026-12-12",
+    "cola": 3.6
+  },
+  "years": {
+    "2026": {
+      "low": { "10": 180.42, "20": 356.66 },
+      "base": {
+        "30": { "alone": 552.47, "spouse": 617.47, "child": 596.47, "spouseChild": 666.47, "addChild": 32.00, "addSchool": 105.00, "spouseAA": 61.00 },
+        "40": { "alone": 795.84, "spouse": 882.84, "child": 853.84, "spouseChild": 947.84, "addChild": 43.00, "addSchool": 140.00, "spouseAA": 81.00 },
+        "50": { "alone": 1132.90, "spouse": 1241.90, "child": 1205.90, "spouseChild": 1322.90, "addChild": 54.00, "addSchool": 176.00, "spouseAA": 101.00 },
+        "60": { "alone": 1435.02, "spouse": 1566.02, "child": 1523.02, "spouseChild": 1663.02, "addChild": 65.00, "addSchool": 211.00, "spouseAA": 121.00 },
+        "70": { "alone": 1808.45, "spouse": 1961.45, "child": 1910.45, "spouseChild": 2074.45, "addChild": 76.00, "addSchool": 246.00, "spouseAA": 141.00 },
+        "80": { "alone": 2102.15, "spouse": 2277.15, "child": 2219.15, "spouseChild": 2406.15, "addChild": 87.00, "addSchool": 281.00, "spouseAA": 161.00 },
+        "90": { "alone": 2362.30, "spouse": 2559.30, "child": 2494.30, "spouseChild": 2704.30, "addChild": 98.00, "addSchool": 317.00, "spouseAA": 181.00 },
+        "100": { "alone": 3938.58, "spouse": 4158.17, "child": 4085.43, "spouseChild": 4318.99, "addChild": 109.11, "addSchool": 352.45, "spouseAA": 201.41 }
+      }
+    },
+    "2027": {
+      "low": { "10": 186.92, "20": 369.50 },
+      "base": {
+        "30": { "alone": 572.36, "spouse": 640.36, "child": 617.36, "spouseChild": 690.36, "addChild": 33.00, "addSchool": 109.00, "spouseAA": 62.00 },
+        "40": { "alone": 824.49, "spouse": 915.49, "child": 884.49, "spouseChild": 981.49, "addChild": 45.00, "addSchool": 146.00, "spouseAA": 83.00 },
+        "50": { "alone": 1173.68, "spouse": 1286.68, "child": 1249.68, "spouseChild": 1370.68, "addChild": 56.00, "addSchool": 182.00, "spouseAA": 105.00 },
+        "60": { "alone": 1486.68, "spouse": 1622.68, "child": 1577.68, "spouseChild": 1722.68, "addChild": 67.00, "addSchool": 219.00, "spouseAA": 125.00 },
+        "70": { "alone": 1873.55, "spouse": 2032.55, "child": 1979.55, "spouseChild": 2148.55, "addChild": 79.00, "addSchool": 255.00, "spouseAA": 146.00 },
+        "80": { "alone": 2177.83, "spouse": 2359.83, "child": 2298.83, "spouseChild": 2492.83, "addChild": 90.00, "addSchool": 292.00, "spouseAA": 166.00 },
+        "90": { "alone": 2447.34, "spouse": 2651.34, "child": 2583.34, "spouseChild": 2801.34, "addChild": 101.00, "addSchool": 328.00, "spouseAA": 188.00 },
+        "100": { "alone": 4080.37, "spouse": 4307.87, "child": 4232.51, "spouseChild": 4474.47, "addChild": 113.04, "addSchool": 365.14, "spouseAA": 208.66 }
+      }
+    }
+  }
+}
