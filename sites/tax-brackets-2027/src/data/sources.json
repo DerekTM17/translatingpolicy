@@ -1,0 +1,6 @@
+[
+  { "id": "rp2635", "label": "IRS Revenue Procedure 2026-35: inflation adjustments for tax year 2027", "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf", "used": "2027 brackets, standard deductions, aged or blind amounts, EITC table", "cadence": "Yearly (each fall)" },
+  { "id": "ir2026133", "label": "IRS news release IR-2026-133 (Nov. 5, 2026): tax inflation adjustments for 2027", "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts", "used": "2027 child tax credit ($2,300, $1,800 refundable), headline figures", "cadence": "Yearly (each fall)" },
+  { "id": "rp2532", "label": "IRS Revenue Procedure 2025-32: inflation adjustments for tax year 2026", "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf", "used": "2026 brackets, standard deductions, aged or blind amounts, child tax credit", "cadence": "Yearly (each fall)" },
+  { "id": "usc24", "label": "26 U.S.C. 24: child tax credit (phaseout thresholds)", "url": "https://www.law.cornell.edu/uscode/text/26/24", "used": "$200,000 / $400,000 phaseout start, $50 per $1,000", "cadence": "When Congress amends" }
+]

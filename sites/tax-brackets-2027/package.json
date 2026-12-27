@@ -1,0 +1,23 @@
+{
+  "name": "tax-brackets-2027",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Your 2027 Tax Check: what the IRS 2027 bracket and standard deduction changes do to your federal income tax.",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/*.node.mjs",
+    "build": "node scripts/check-data.mjs && vite build",
+    "preview": "vite preview",
+    "check-data": "node scripts/check-data.mjs"
+  },
+  "dependencies": {
+    "d3": "^7.9.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.3.8"
+  }
+}
