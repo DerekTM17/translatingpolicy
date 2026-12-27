@@ -1,0 +1,18 @@
+{
+  "source": {
+    "name": "Social Security Administration, 2027 Social Security Changes fact sheet",
+    "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+    "rulesUrl": "https://www.ssa.gov/oact/cola/rtea.html",
+    "fraUrl": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html",
+    "checked": "2026-12-13"
+  },
+  "cola2027Percent": 3.6,
+  "earningsTest": {
+    "underFra": { "2026": 24480, "2027": 25560, "withholdOnePer": 2 },
+    "fraYear": { "2026": 65160, "2027": 67920, "withholdOnePer": 3 }
+  },
+  "taxMax": { "2026": 184500, "2027": 192300, "oasdiEmployeeRate": 0.062 },
+  "sgaMonthly": { "nonBlind": { "2026": 1690, "2027": 1770 }, "blind": { "2026": 2830, "2027": 2950 } },
+  "averageRetiredWorkerAfterCola2027": 2170,
+  "fullRetirementAge": { "bornIn1960OrLater": 67 }
+}

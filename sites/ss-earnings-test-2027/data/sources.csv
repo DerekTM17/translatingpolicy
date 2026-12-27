@@ -1,0 +1,13 @@
+item,2026,2027,unit,source_url,update_cadence,notes
+Earnings test limit under full retirement age,24480,25560,dollars per year,https://www.ssa.gov/news/en/cola/factsheets/2027.html,yearly in October with the COLA,$1 held back for every $2 over the limit
+Earnings test limit under full retirement age (monthly),2040,2130,dollars per month,https://www.ssa.gov/news/en/cola/factsheets/2027.html,yearly in October,monthly rule for first year of retirement; not used in v1 math
+Earnings test limit in year reaching full retirement age,65160,67920,dollars per year,https://www.ssa.gov/news/en/cola/factsheets/2027.html,yearly in October,$1 for every $3 over; only earnings before the FRA month count
+Withholding rules and recomputation at full retirement age,,,,https://www.ssa.gov/oact/cola/rtea.html,as law changes,earnings in or after the FRA month do not count; benefit raised at FRA
+Full retirement age for people born 1960 or later,,67,years,https://www.ssa.gov/benefits/retirement/planner/agereduction.html,fixed in law (1983 amendments),born 1960 reach FRA in 2027
+Maximum taxable earnings (Social Security),184500,192300,dollars,https://www.ssa.gov/news/en/cola/factsheets/2027.html,yearly in October,employee rate 6.2%; max extra tax 2027 = 7800 x 0.062 = 483.60
+Substantial gainful activity (non blind),1690,1770,dollars per month,https://www.ssa.gov/news/en/cola/factsheets/2027.html,yearly in October,SSDI shown for context only
+Substantial gainful activity (blind),2830,2950,dollars per month,https://www.ssa.gov/news/en/cola/factsheets/2027.html,yearly in October,SSDI shown for context only
+COLA,,3.6,percent,https://www.ssa.gov/news/en/cola/factsheets/2027.html,yearly in October,
+Average retired worker benefit after COLA (Jan 2027),,2170,dollars per month,https://www.ssa.gov/news/en/cola/factsheets/2027.html,yearly,
+Example: under FRA earning 40000,9760,7220,dollars held back,derived,,(40000 - limit) / 2; 2027 is 540 less than 2026
+Example: FRA year earning 75000 before FRA month,3280,2360,dollars held back,derived,,(75000 - limit) / 3
