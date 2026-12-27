@@ -1,0 +1,23 @@
+{
+  "name": "gas-tax-road-money",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Your Gas Tax, Your Road Money: what you pay in federal fuel tax and what your state gets back, with the Dec 11, 2026 highway extension deadline.",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/*.node.mjs",
+    "build": "node scripts/check-data.mjs && vite build",
+    "preview": "vite preview",
+    "check-data": "node scripts/check-data.mjs"
+  },
+  "dependencies": {
+    "d3": "^7.9.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.3.8"
+  }
+}
