@@ -1,0 +1,50 @@
+{
+  "asOf": "2026-11-27",
+  "poverty2026": {
+    "source": "HHS 2026 poverty guidelines, 91 FR (Jan 15, 2026), doc 2026-00755",
+    "contiguous": { "first": 15960, "each": 5680 },
+    "alaska": { "first": 19950, "each": 7100 },
+    "hawaii": { "first": 18360, "each": 6530 }
+  },
+  "rap": {
+    "source": "One Big Beautiful Bill Act (Pub. L. 119-21) RAP terms as summarized by NCLC, July 2026; ED RISE committee comparison, Sept 25, 2025",
+    "minMonthly": 10,
+    "perDependentMonthly": 50,
+    "zeroPctAtOrBelow": 10000,
+    "brackets": [
+      { "upTo": 20000, "pct": 0.01 },
+      { "upTo": 30000, "pct": 0.02 },
+      { "upTo": 40000, "pct": 0.03 },
+      { "upTo": 50000, "pct": 0.04 },
+      { "upTo": 60000, "pct": 0.05 },
+      { "upTo": 70000, "pct": 0.06 },
+      { "upTo": 80000, "pct": 0.07 },
+      { "upTo": 90000, "pct": 0.08 },
+      { "upTo": 100000, "pct": 0.09 },
+      { "upTo": null, "pct": 0.10 }
+    ],
+    "forgivenessYears": 30
+  },
+  "ibr": {
+    "source": "ED RISE committee IBR comparison, Sept 25, 2025; 20 U.S.C. 1098e",
+    "povertyMultiple": 1.5,
+    "pctPre2014": 0.15,
+    "pct2014": 0.10,
+    "forgivenessPre2014": 25,
+    "forgiveness2014": 20
+  },
+  "tieredStandard": {
+    "source": "OBBBA Tiered Standard Plan as summarized by NCLC, July 2026",
+    "terms": [
+      { "under": 25000, "years": 10 },
+      { "under": 50000, "years": 15 },
+      { "under": 100000, "years": 20 },
+      { "under": null, "years": 25 }
+    ]
+  },
+  "save": {
+    "enrolled": 7500000,
+    "enrolledSource": "U.S. Department of Education press release on next steps for SAVE borrowers",
+    "defaultIfNoChoice": "Standard Repayment Plan or Tiered Standard Plan"
+  }
+}
