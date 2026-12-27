@@ -1,0 +1,65 @@
+{
+  "checked": "2026-12-08",
+  "priceMonth": "October 2026",
+  "priceSource": {
+    "name": "BLS Average Retail Food and Energy Prices, U.S. City Average (CPI average price data, not seasonally adjusted)",
+    "url": "https://www.bls.gov/regions/mid-atlantic/data/AverageRetailFoodAndEnergyPrices_USandWest_Table.htm"
+  },
+  "changeSource": {
+    "name": "USDA ERS Food Price Outlook, November 2026 (updated 2026-11-24): October 2026 vs September 2025 CPI change by category",
+    "url": "https://ers.usda.gov/data-products/food-price-outlook/summary-findings",
+    "note": "October 2025 CPI data were never collected, so USDA compares October 2026 with September 2025 (13 months)."
+  },
+  "nextRelease": {
+    "date": "2026-12-10",
+    "label": "November 2026 CPI, 8:30 AM ET",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+  },
+  "outlook": {
+    "foodAtHome2026": 2.4,
+    "foodAtHome2027": 1.9,
+    "foodAtHome2027Low": -3.4,
+    "foodAtHome2027High": 7.8,
+    "foodAway2027": 3.6,
+    "foodAtHomeYoY": 2.2,
+    "foodAwayYoY": 4.0
+  },
+  "categories": {
+    "beef": { "label": "Beef and veal", "change": 4.1 },
+    "pork": { "label": "Pork", "change": -1.1 },
+    "poultry": { "label": "Poultry", "change": 1.5 },
+    "eggs": { "label": "Eggs", "change": -20.6 },
+    "dairy": { "label": "Dairy", "change": -0.1 },
+    "fruit": { "label": "Fresh fruits", "change": 5.1 },
+    "veg": { "label": "Fresh vegetables", "change": 5.0 },
+    "sweets": { "label": "Sugar and sweets", "change": 5.9 },
+    "drinks": { "label": "Nonalcoholic beverages", "change": 3.5 },
+    "cereals": { "label": "Cereals and bakery", "change": null },
+    "other": { "label": "Other (no USDA figure)", "change": null }
+  },
+  "items": [
+    { "id": "eggs", "name": "Eggs, grade A large", "unit": "dozen", "sep2026": 2.272, "oct2026": 2.320, "cat": "eggs", "qty": 1 },
+    { "id": "milk", "name": "Milk, whole", "unit": "gallon", "sep2026": 4.106, "oct2026": 4.101, "cat": "dairy", "qty": 1 },
+    { "id": "bread", "name": "Bread, white", "unit": "lb", "sep2026": 1.830, "oct2026": 1.861, "cat": "cereals", "qty": 1 },
+    { "id": "beef", "name": "Ground beef, 100% beef", "unit": "lb", "sep2026": 6.792, "oct2026": 6.755, "cat": "beef", "qty": 1 },
+    { "id": "sirloin", "name": "Sirloin steak, Choice", "unit": "lb", "sep2026": 14.106, "oct2026": 13.848, "cat": "beef", "qty": 0 },
+    { "id": "chicken", "name": "Chicken breast, boneless", "unit": "lb", "sep2026": 4.203, "oct2026": 4.099, "cat": "poultry", "qty": 2 },
+    { "id": "wholechicken", "name": "Whole chicken", "unit": "lb", "sep2026": 2.064, "oct2026": 2.026, "cat": "poultry", "qty": 0 },
+    { "id": "bacon", "name": "Bacon, sliced", "unit": "lb", "sep2026": 6.756, "oct2026": 6.686, "cat": "pork", "qty": 1 },
+    { "id": "chops", "name": "Pork chops, boneless", "unit": "lb", "sep2026": 4.550, "oct2026": 4.518, "cat": "pork", "qty": 0 },
+    { "id": "ham", "name": "Ham, boneless", "unit": "lb", "sep2026": 5.450, "oct2026": 5.260, "cat": "pork", "qty": 0 },
+    { "id": "cheddar", "name": "Cheddar cheese", "unit": "lb", "sep2026": 6.133, "oct2026": 6.127, "cat": "dairy", "qty": 1 },
+    { "id": "icecream", "name": "Ice cream", "unit": "half gallon", "sep2026": 5.931, "oct2026": 6.032, "cat": "dairy", "qty": 0 },
+    { "id": "coffee", "name": "Coffee, ground", "unit": "lb", "sep2026": 9.332, "oct2026": 9.249, "cat": "drinks", "qty": 1 },
+    { "id": "bananas", "name": "Bananas", "unit": "lb", "sep2026": 0.656, "oct2026": 0.655, "cat": "fruit", "qty": 2 },
+    { "id": "strawberries", "name": "Strawberries", "unit": "12 oz", "sep2026": 2.840, "oct2026": 2.806, "cat": "fruit", "qty": 0 },
+    { "id": "potatoes", "name": "Potatoes, white", "unit": "lb", "sep2026": 0.989, "oct2026": 0.990, "cat": "veg", "qty": 3 },
+    { "id": "tomatoes", "name": "Tomatoes", "unit": "lb", "sep2026": 1.992, "oct2026": 2.084, "cat": "veg", "qty": 1 },
+    { "id": "lettuce", "name": "Iceberg lettuce", "unit": "lb", "sep2026": 1.636, "oct2026": 1.962, "cat": "veg", "qty": 0 },
+    { "id": "pasta", "name": "Spaghetti and macaroni", "unit": "lb", "sep2026": 1.375, "oct2026": 1.384, "cat": "cereals", "qty": 0 },
+    { "id": "rice", "name": "Rice, white", "unit": "lb", "sep2026": 1.118, "oct2026": 1.101, "cat": "cereals", "qty": 0 },
+    { "id": "sugar", "name": "Sugar, white", "unit": "lb", "sep2026": 1.019, "oct2026": 1.001, "cat": "sweets", "qty": 0 },
+    { "id": "beans", "name": "Dried beans", "unit": "lb", "sep2026": 1.669, "oct2026": 1.680, "cat": "other", "qty": 0 },
+    { "id": "chips", "name": "Potato chips", "unit": "16 oz", "sep2026": 6.668, "oct2026": 6.638, "cat": "other", "qty": 0 }
+  ]
+}
