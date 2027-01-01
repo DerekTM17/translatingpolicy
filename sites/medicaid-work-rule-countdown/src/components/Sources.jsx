@@ -21,7 +21,7 @@ export default function Sources() {
 
       <h2 className="h2 mt-12">Sources and method</h2>
       <p className="mt-2 max-w-3xl muted">
-        Rules come from federal primary sources first: the CMS rule and fact sheet, the Federal Register, and CMS guidance letters. The December 11 state tally comes from public reports reviewed December 18. Alaska’s December 21 announcement is shown separately. Each state record includes its review date and source references.
+        Rules come from federal primary sources first: the CMS rule and fact sheet, the Federal Register, and CMS guidance letters. The December 11 state tally comes from public reports reviewed December 18. Alaska’s December 21 announcement is shown separately. Each state record includes its review date and source references. Disability exemption wording was checked against the statute on Nov 30, 2026.
       </p>
       <p className="mt-3">
         <a className="focus-ring font-semibold text-accent underline underline-offset-4"
